@@ -1,0 +1,978 @@
+{
+  "games": [
+    {
+      "id": "igdb-119388",
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "titleJa": "ゼルダの伝説 ティアーズ オブ ザ キングダム",
+      "summary": "An epic adventure across the land and skies of Hyrule awaits, where your imagination fuels new abilities to craft, explore, and battle.",
+      "summaryJa": "果てなき冒険は、大空へ。ハイラルの大地と空、そして地底を舞台に、自由な発想とクラフト能力で謎と強敵に挑むアクションアドベンチャー。",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Puzzle"
+      ],
+      "platforms": [
+        "Switch"
+      ],
+      "releaseDate": "2023-05-12",
+      "rating": 96.2,
+      "ratingCount": 1850,
+      "hypes": 1350,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vmg.jpg",
+      "storeUrls": {
+        "nintendo": "https://store-jp.nintendo.com/"
+      },
+      "trendScore": 97.5
+    },
+    {
+      "id": "igdb-279661",
+      "title": "Monster Hunter Wilds",
+      "titleJa": "モンスターハンターワイルズ",
+      "summary": "The unbridled force of nature runs wild and relentless, with environments transforming drastically from one moment to the next in this next-generation hunting action RPG.",
+      "summaryJa": "刻一刻とダイナミックに姿を変えるフィールドで、驚天動地のハンティング体験が幕を開ける『モンスターハンター』シリーズ最新作。",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2025-02-28",
+      "rating": 89.4,
+      "ratingCount": 620,
+      "hypes": 1420,
+      "currentPlayers": 184500,
+      "steamReviewLabel": "非常に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/2246340/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 96.8
+    },
+    {
+      "id": "igdb-119171",
+      "title": "Baldur's Gate 3",
+      "titleJa": "バルダーズ・ゲート3",
+      "summary": "Gather your party and return to the Forgotten Realms in a tale of fellowship and betrayal, sacrifice and survival, and the lure of absolute power.",
+      "summaryJa": "圧倒的な自由度と膨大な選択肢が物語を織りなす王道ターン制ファンタジーRPG。仲間と共にフォーゴトン・レルムの運命を切り開け。",
+      "genres": [
+        "RPG",
+        "Strategy",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2023-08-03",
+      "rating": 96.4,
+      "ratingCount": 2300,
+      "hypes": 1100,
+      "currentPlayers": 76500,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/1086940/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 94.1
+    },
+    {
+      "id": "igdb-305152",
+      "title": "Astro Bot",
+      "titleJa": "アストロボット",
+      "summary": "Join Astro in a supersized space adventure across more than 50 planets packed with PlayStation heritage, creative power-ups, and tactile DualSense feedback.",
+      "summaryJa": "50以上の個性豊かな惑星を巡り、散りばめられた仲間たちを救出する3Dアクション。DualSenseの触覚フィードバックを活かした極上の操作感が魅力。",
+      "genres": [
+        "Platform",
+        "Adventure"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "releaseDate": "2024-09-06",
+      "rating": 94.6,
+      "ratingCount": 760,
+      "hypes": 880,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co87cu.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/"
+      },
+      "trendScore": 93.6
+    },
+    {
+      "id": "igdb-119133",
+      "title": "Elden Ring",
+      "titleJa": "エルデンリング",
+      "summary": "Rise, Tarnished, and be guided by grace to brandish the power of the Elden Ring and become an Elden Lord in the Lands Between.",
+      "summaryJa": "フロム・ソフトウェアとジョージ・R・R・マーティンが手掛ける本格ダークファンタジーアクションRPG。広大な狭間の地を探索し、エルデの王を目指せ。",
+      "genres": [
+        "RPG",
+        "Action",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2022-02-25",
+      "rating": 95.8,
+      "ratingCount": 2450,
+      "hypes": 980,
+      "currentPlayers": 68200,
+      "steamReviewLabel": "非常に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/1245620/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 93.1
+    },
+    {
+      "id": "igdb-137269",
+      "title": "Black Myth: Wukong",
+      "titleJa": "黒神話：悟空",
+      "summary": "An action RPG rooted in Chinese mythology. Set out as the Destined One to venture into the challenges and marvels ahead to uncover the obscured truth.",
+      "summaryJa": "中国神話『西遊記』を題材にした重厚なアクションRPG。「天命人」として数々の妖怪や強大なボスと激闘を繰り広げる。",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "platforms": [
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2024-08-20",
+      "rating": 86.7,
+      "ratingCount": 1120,
+      "hypes": 1280,
+      "currentPlayers": 92400,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/2358720/",
+        "playstation": "https://store.playstation.com/"
+      },
+      "trendScore": 93
+    },
+    {
+      "id": "igdb-254188",
+      "title": "Super Mario Bros. Wonder",
+      "titleJa": "スーパーマリオブラザーズ ワンダー",
+      "summary": "Classic Mario side-scrolling gameplay is turned on its head with the addition of Wonder Flowers that transform courses in unexpected ways.",
+      "summaryJa": "新アイテム「ワンダーフラワー」に触れるとコースの遊びが劇的に変化！驚きと発見に満ちた2D横スクロールマリオの完全新作。",
+      "genres": [
+        "Platform",
+        "Adventure"
+      ],
+      "platforms": [
+        "Switch"
+      ],
+      "releaseDate": "2023-10-20",
+      "rating": 91.8,
+      "ratingCount": 920,
+      "hypes": 940,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6nnl.jpg",
+      "storeUrls": {
+        "nintendo": "https://store-jp.nintendo.com/"
+      },
+      "trendScore": 92.8
+    },
+    {
+      "id": "igdb-1877",
+      "title": "Cyberpunk 2077",
+      "titleJa": "サイバーパンク2077",
+      "summary": "An open-world, action-adventure RPG set in the megalopolis of Night City, where you play as a cyberpunk mercenary wrapped up in a do-or-die fight for survival.",
+      "summaryJa": "巨大都市ナイトシティを舞台に、謎めいたインプラントを巡る生存競争に身を投じるオープンワールド・アクションアドベンチャーRPG。",
+      "genres": [
+        "RPG",
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2020-12-10",
+      "rating": 86.9,
+      "ratingCount": 2680,
+      "hypes": 1200,
+      "currentPlayers": 46700,
+      "steamReviewLabel": "非常に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/1091500/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 90
+    },
+    {
+      "id": "igdb-17000",
+      "title": "Stardew Valley",
+      "titleJa": "スターデューバレー",
+      "summary": "You have inherited your grandfather’s old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life.",
+      "summaryJa": "祖父から受け継いだ荒れ果てた農場を再建し、作物栽培・牧畜・採掘・住人との交流を気ままに楽しめる不朽の名作スローライフRPG。",
+      "genres": [
+        "Simulator",
+        "RPG",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "Switch",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2016-02-26",
+      "rating": 91.5,
+      "ratingCount": 2150,
+      "hypes": 420,
+      "currentPlayers": 83400,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/413150/",
+        "nintendo": "https://store-jp.nintendo.com/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 89.9
+    },
+    {
+      "id": "igdb-250616",
+      "title": "Helldivers 2",
+      "titleJa": "ヘルダイバー2",
+      "summary": "The Galaxy’s Last Line of Offence. Enlist in the Helldivers and join the fight for freedom across a hostile galaxy in a fast, frantic, and ferocious third-person shooter.",
+      "summaryJa": "銀河の自由と管理民主主義を守るため、最大4人で協力して強大なエイリアン軍団に立ち向かう白熱のサードパーソン・コープシューター。",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "platforms": [
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2024-02-08",
+      "rating": 85.4,
+      "ratingCount": 980,
+      "hypes": 810,
+      "currentPlayers": 49800,
+      "steamReviewLabel": "やや好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/553850/",
+        "playstation": "https://store.playstation.com/"
+      },
+      "trendScore": 88.6
+    },
+    {
+      "id": "igdb-204350",
+      "title": "Final Fantasy VII Rebirth",
+      "titleJa": "ファイナルファンタジーVII リバース",
+      "summary": "Cloud and his comrades escape the dystopian city of Midgar and embark on a journey across the wide world in pursuit of the vengeful swordsman Sephiroth.",
+      "summaryJa": "ミッドガルを脱出したクラウドたちが広大なワールドマップを巡り、宿敵セフィロスを追う『FFVII リメイク』プロジェクト第2作。",
+      "genres": [
+        "RPG",
+        "Action",
+        "Adventure"
+      ],
+      "platforms": [
+        "PS5",
+        "PC"
+      ],
+      "releaseDate": "2024-02-29",
+      "rating": 92.4,
+      "ratingCount": 830,
+      "hypes": 1150,
+      "currentPlayers": 24700,
+      "steamReviewLabel": "非常に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909400/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/2909400/",
+        "playstation": "https://store.playstation.com/"
+      },
+      "trendScore": 88.6
+    },
+    {
+      "id": "igdb-143616",
+      "title": "Splatoon 3",
+      "titleJa": "スプラトゥーン3",
+      "summary": "Enter the Splatlands, a sun-scorched desert inhabited by battle-hardened Inklings and Octolings, featuring 4v4 Turf War, Salmon Run, and story mode.",
+      "summaryJa": "インクを塗り合って陣地を競う4対4のナワバリバトルをはじめ、協力モード「サーモンラン」など多彩な遊びが詰まったアクションシューター。",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "platforms": [
+        "Switch"
+      ],
+      "releaseDate": "2022-09-09",
+      "rating": 84.7,
+      "ratingCount": 680,
+      "hypes": 820,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4q5e.jpg",
+      "storeUrls": {
+        "nintendo": "https://store-jp.nintendo.com/"
+      },
+      "trendScore": 88.6
+    },
+    {
+      "id": "igdb-217591",
+      "title": "Pikmin 4",
+      "titleJa": "ピクミン4",
+      "summary": "Meet Pikmin, small plantlike creatures you can grow, pluck, guide, and send into battle with enemies multiple times their size alongside rescue pup Oatchi.",
+      "summaryJa": "不思議な生き物「ピクミン」と相棒の宇宙犬「オッチン」と共に未知の惑星を探索し、遭難者を救助するAIアクションゲーム。",
+      "genres": [
+        "Strategy",
+        "Adventure"
+      ],
+      "platforms": [
+        "Switch"
+      ],
+      "releaseDate": "2023-07-21",
+      "rating": 88.6,
+      "ratingCount": 510,
+      "hypes": 640,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6982.jpg",
+      "storeUrls": {
+        "nintendo": "https://store-jp.nintendo.com/"
+      },
+      "trendScore": 88.5
+    },
+    {
+      "id": "igdb-151665",
+      "title": "Palworld",
+      "titleJa": "パルワールド",
+      "summary": "Fight, farm, build and work alongside mysterious creatures called Pals in this completely new multiplayer, open world survival and crafting game.",
+      "summaryJa": "不思議な生き物「パル」を集めて、戦闘・建築・農業・工場労働などを共に楽しむマルチプレイ対応オープンワールドサバイバルクラフトゲーム。",
+      "genres": [
+        "Adventure",
+        "Survival",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2024-01-19",
+      "rating": 82.1,
+      "ratingCount": 890,
+      "hypes": 740,
+      "currentPlayers": 54300,
+      "steamReviewLabel": "非常に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/1623730/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 87.8
+    },
+    {
+      "id": "igdb-19565",
+      "title": "Factorio",
+      "titleJa": "ファクトリオ",
+      "summary": "Build and maintain automated factories on an alien planet, mining resources, researching technologies, and defending against native enemies.",
+      "summaryJa": "未知の惑星で資源を採掘し、ベルトコンベアやロボットを駆使して巨大な自動化工場を建設・拡張していく極上の工場建設シミュレーション。",
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "Switch"
+      ],
+      "releaseDate": "2020-08-14",
+      "rating": 93.1,
+      "ratingCount": 1120,
+      "hypes": 460,
+      "currentPlayers": 38900,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427520/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/427520/",
+        "nintendo": "https://store-jp.nintendo.com/"
+      },
+      "trendScore": 87.5
+    },
+    {
+      "id": "igdb-228530",
+      "title": "Hades II",
+      "titleJa": "ハデス II",
+      "summary": "Battle beyond the Underworld using dark sorcery to take on the Titan of Time in this bewitching sequel to the award-winning rogue-like dungeon crawler.",
+      "summaryJa": "冥界の王女メリノエとなり、魔術と武具を駆使して時の巨神クロノスに挑む、傑作ローグライクアクション待望の続編。",
+      "genres": [
+        "Action",
+        "RPG",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "Switch"
+      ],
+      "releaseDate": "2024-05-06",
+      "rating": 93.2,
+      "ratingCount": 540,
+      "hypes": 860,
+      "currentPlayers": 21400,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/1145350/",
+        "nintendo": "https://store-jp.nintendo.com/"
+      },
+      "trendScore": 87.2
+    },
+    {
+      "id": "igdb-252826",
+      "title": "Metaphor: ReFantazio",
+      "titleJa": "メタファー：リファンタジオ",
+      "summary": "From the creative minds behind Persona 3, 4, and 5 comes a fantasy RPG where you write your destiny and rise above fear in a kingdom in turmoil.",
+      "summaryJa": "『ペルソナ』シリーズのクリエイター陣が贈る完全新作ファンタジーRPG。王位争奪戦を巡る壮大な旅と戦略的なコマンドバトルを描く。",
+      "genres": [
+        "RPG",
+        "Turn-based strategy"
+      ],
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2024-10-11",
+      "rating": 93.5,
+      "ratingCount": 680,
+      "hypes": 790,
+      "currentPlayers": 19600,
+      "steamReviewLabel": "非常に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679460/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/2679460/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 86.7
+    },
+    {
+      "id": "igdb-191692",
+      "title": "Street Fighter 6",
+      "titleJa": "ストリートファイター6",
+      "summary": "Capcom’s newest challenger brings Fighting Ground, World Tour, and Battle Hub together with accessible Modern controls and deep competitive mechanics.",
+      "summaryJa": "ドライブシステムとモダン操作で初心者から上級者まで熱狂できる、対戦格闘ゲームの金字塔シリーズ最新作。",
+      "genres": [
+        "Fighting",
+        "Action"
+      ],
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2023-06-02",
+      "rating": 90.3,
+      "ratingCount": 780,
+      "hypes": 690,
+      "currentPlayers": 26800,
+      "steamReviewLabel": "非常に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/1364780/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 86.7
+    },
+    {
+      "id": "igdb-267306",
+      "title": "Balatro",
+      "titleJa": "バラトロ",
+      "summary": "A hypnotically satisfying deckbuilder where you play illegal poker hands, discover game-changing jokers, and trigger adrenaline-pumping, outrageous combos.",
+      "summaryJa": "ポーカーの役と特殊なジョーカーカードを組み合わせて規格外のスコアを叩き出す、中毒性抜群のローグライク・デッキ構築ゲーム。",
+      "genres": [
+        "Card & Board Game",
+        "Strategy",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "Switch",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2024-02-20",
+      "rating": 92.6,
+      "ratingCount": 710,
+      "hypes": 510,
+      "currentPlayers": 28900,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/2379780/",
+        "nintendo": "https://store-jp.nintendo.com/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 86.5
+    },
+    {
+      "id": "igdb-152208",
+      "title": "Forza Horizon 5",
+      "titleJa": "フォルツァ ホライゾン 5",
+      "summary": "Explore the vibrant and ever-evolving open world landscapes of Mexico with limitless, fun driving action in hundreds of the world’s greatest cars.",
+      "summaryJa": "メキシコの広大で変化に富んだオープンワールドを数百台の名車で駆け抜ける、圧倒的美麗グラフィックのドライブレーシングゲーム。",
+      "genres": [
+        "Racing",
+        "Simulator"
+      ],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "releaseDate": "2021-11-09",
+      "rating": 90.1,
+      "ratingCount": 1140,
+      "hypes": 580,
+      "currentPlayers": 18200,
+      "steamReviewLabel": "非常に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/1551360/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 84.5
+    },
+    {
+      "id": "igdb-267289",
+      "title": "Lethal Company",
+      "titleJa": "リーサルカンパニー",
+      "summary": "A co-op horror about scavenging at abandoned moons to sell scrap to the Company before your quota expires.",
+      "summaryJa": "廃墟と化した惑星でスクラップを集めてノルマ達成を目指す、ハプニングと絶叫が絶えない協力型ホラーアクション。",
+      "genres": [
+        "Horror",
+        "Survival",
+        "Indie"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "releaseDate": "2023-10-23",
+      "rating": 85.2,
+      "ratingCount": 520,
+      "hypes": 380,
+      "currentPlayers": 34200,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/1966720/"
+      },
+      "trendScore": 84.4
+    },
+    {
+      "id": "igdb-14593",
+      "title": "Hollow Knight",
+      "titleJa": "ホロウナイト",
+      "summary": "Forge your own path in Hollow Knight! An epic action adventure through a vast ruined kingdom of insects and heroes.",
+      "summaryJa": "滅びゆくムシたちの王国「ハロウネスト」の地下深くを探索する、美しくも歯ごたえのある2Dメトロイドヴァニア・アクションアドベンチャー。",
+      "genres": [
+        "Platform",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "Switch",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2017-02-24",
+      "rating": 92.8,
+      "ratingCount": 1980,
+      "hypes": 490,
+      "currentPlayers": 14600,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/367520/",
+        "nintendo": "https://store-jp.nintendo.com/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 83.7
+    },
+    {
+      "id": "igdb-252829",
+      "title": "Persona 3 Reload",
+      "titleJa": "ペルソナ3 リロード",
+      "summary": "Step into the shoes of a transfer student thrust into an unexpected fate when entering the hour hidden between one day and the next.",
+      "summaryJa": "名作『ペルソナ3』を最新グラフィックと洗練されたシステムで完全リメイク。影時間の謎と特別課外活動部の青春を描くジュブナイルRPG。",
+      "genres": [
+        "RPG",
+        "Turn-based strategy"
+      ],
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2024-02-02",
+      "rating": 89.7,
+      "ratingCount": 640,
+      "hypes": 670,
+      "currentPlayers": 11200,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/2161700/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 82.9
+    },
+    {
+      "id": "igdb-75235",
+      "title": "Slay the Spire",
+      "titleJa": "スレイ・ザ・スパイア",
+      "summary": "We fused card games and roguelikes together to make the best single player deckbuilder we could. Craft a unique deck, encounter bizarre creatures, and discover relics.",
+      "summaryJa": "デッキ構築型カードゲームとローグライクを融合させた金字塔。カードとレリックのシナジーを組み立てて塔の頂上を目指せ。",
+      "genres": [
+        "Card & Board Game",
+        "Strategy",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "Switch",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2019-01-23",
+      "rating": 90.4,
+      "ratingCount": 1470,
+      "hypes": 310,
+      "currentPlayers": 16900,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/646570/",
+        "nintendo": "https://store-jp.nintendo.com/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 82.1
+    },
+    {
+      "id": "igdb-204543",
+      "title": "Dragon's Dogma 2",
+      "titleJa": "ドラゴンズドグマ 2",
+      "summary": "A narrative-driven single-player action RPG that challenges players to choose their own experience alongside AI-controlled Pawns in a richly detailed fantasy world.",
+      "summaryJa": "AI従者「ポーン」と共に広大な王道ファンタジー世界を旅するオープンワールドアクションRPG。物理演算と多彩なジョブが織りなす冒険が魅力。",
+      "genres": [
+        "RPG",
+        "Action",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2024-03-22",
+      "rating": 83.4,
+      "ratingCount": 640,
+      "hypes": 870,
+      "currentPlayers": 8900,
+      "steamReviewLabel": "賛否両論",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/2054970/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 81.2
+    },
+    {
+      "id": "igdb-217590",
+      "title": "Like a Dragon: Infinite Wealth",
+      "titleJa": "龍が如く8",
+      "summary": "Two larger-than-life heroes, Ichiban Kasuga and Kazuma Kiryu, are brought together by the hand of fate in an RPG spanning Japan and Hawaii.",
+      "summaryJa": "春日一番と桐生一馬のダブル主人公で描くシリーズ最大級のドラマティックRPG。横浜とハワイを股にかけた大冒険と豊富なプレイスポットを収録。",
+      "genres": [
+        "RPG",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2024-01-26",
+      "rating": 89.8,
+      "ratingCount": 590,
+      "hypes": 610,
+      "currentPlayers": 7800,
+      "steamReviewLabel": "非常に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2072450/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/2072450/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 81.1
+    },
+    {
+      "id": "igdb-206954",
+      "title": "Dave the Diver",
+      "titleJa": "デイヴ・ザ・ダイバー",
+      "summary": "A casual, singleplayer adventure RPG featuring deep-sea exploration and fishing during the day and sushi restaurant management at night.",
+      "summaryJa": "昼は神秘的なブルーホールでダイビングと漁を楽しみ、夜は獲れた魚で寿司屋を経営するハイブリッド・海洋アドベンチャーRPG。",
+      "genres": [
+        "Adventure",
+        "RPG",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "Switch",
+        "PS5"
+      ],
+      "releaseDate": "2023-06-28",
+      "rating": 89.2,
+      "ratingCount": 820,
+      "hypes": 440,
+      "currentPlayers": 9400,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/1868140/",
+        "nintendo": "https://store-jp.nintendo.com/",
+        "playstation": "https://store.playstation.com/"
+      },
+      "trendScore": 80.6
+    },
+    {
+      "id": "igdb-187570",
+      "title": "Vampire Survivors",
+      "titleJa": "ヴァンパイアサバイバーズ",
+      "summary": "Mow down thousands of night creatures and survive until dawn in this gothic horror casual game with rogue-lite elements.",
+      "summaryJa": "押し寄せる無数のモンスターを自動攻撃と多彩な武器進化で薙ぎ倒し、夜明けまで生き残る爽快ローグライト・サバイバルアクション。",
+      "genres": [
+        "Action",
+        "Arcade",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "Switch",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2022-10-20",
+      "rating": 87.9,
+      "ratingCount": 1290,
+      "hypes": 350,
+      "currentPlayers": 12300,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/1794680/",
+        "nintendo": "https://store-jp.nintendo.com/",
+        "playstation": "https://store.playstation.com/",
+        "xbox": "https://www.xbox.com/"
+      },
+      "trendScore": 80.6
+    },
+    {
+      "id": "igdb-142599",
+      "title": "Indiana Jones and the Great Circle",
+      "titleJa": "インディ・ジョーンズ/大いなる円環",
+      "summary": "Uncover one of history’s greatest mysteries in a first-person, single-player adventure set between the events of Raiders of the Lost Ark and The Last Crusade.",
+      "summaryJa": "考古学者インディ・ジョーンズとなり、世界中を巡って古代の秘宝と陰謀に迫る一人称視点のシネマティック・アクションアドベンチャー。",
+      "genres": [
+        "Adventure",
+        "Action"
+      ],
+      "platforms": [
+        "PC",
+        "Xbox",
+        "PS5"
+      ],
+      "releaseDate": "2024-12-09",
+      "rating": 87.3,
+      "ratingCount": 430,
+      "hypes": 770,
+      "currentPlayers": 6400,
+      "steamReviewLabel": "非常に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2677660/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/2677660/",
+        "xbox": "https://www.xbox.com/",
+        "playstation": "https://store.playstation.com/"
+      },
+      "trendScore": 80.1
+    },
+    {
+      "id": "igdb-190890",
+      "title": "Animal Well",
+      "titleJa": "アニマルウェル",
+      "summary": "Explore a dense, interconnected labyrinth and unravel its many secrets. Collect items to manipulate your environment in surprising and meaningful ways.",
+      "summaryJa": "緻密なドット絵と幻想的な音響に包まれた迷宮を探索し、アイテムの意外な使い方で謎を解き明かす高評価メトロイドヴァニア・パズル。",
+      "genres": [
+        "Puzzle",
+        "Platform",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "Switch",
+        "PS5"
+      ],
+      "releaseDate": "2024-05-09",
+      "rating": 90.6,
+      "ratingCount": 410,
+      "hypes": 320,
+      "currentPlayers": 2100,
+      "steamReviewLabel": "圧倒的に好評",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/813230/header.jpg",
+      "storeUrls": {
+        "steam": "https://store.steampowered.com/app/813230/",
+        "nintendo": "https://store-jp.nintendo.com/",
+        "playstation": "https://store.playstation.com/"
+      },
+      "trendScore": 73.3
+    }
+  ],
+  "streamerTrends": [
+    {
+      "igdbId": "279661",
+      "twitchGameId": "1857489660",
+      "title": "Monster Hunter Wilds",
+      "titleJa": "モンスターハンターワイルズ",
+      "boxArtUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg",
+      "totalViewers": 48600,
+      "activeStreams": 135,
+      "viewersPerStream": 360,
+      "streamerScore": 93.1
+    },
+    {
+      "igdbId": "191692",
+      "twitchGameId": "55453844",
+      "title": "Street Fighter 6",
+      "titleJa": "ストリートファイター6",
+      "boxArtUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg",
+      "totalViewers": 27900,
+      "activeStreams": 112,
+      "viewersPerStream": 249.1,
+      "streamerScore": 90
+    },
+    {
+      "igdbId": "267306",
+      "twitchGameId": "1241247829",
+      "title": "Balatro",
+      "titleJa": "バラトロ",
+      "boxArtUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg",
+      "totalViewers": 16400,
+      "activeStreams": 68,
+      "viewersPerStream": 241.2,
+      "streamerScore": 89
+    },
+    {
+      "igdbId": "267289",
+      "twitchGameId": "2085980140",
+      "title": "Lethal Company",
+      "titleJa": "リーサルカンパニー",
+      "boxArtUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg",
+      "totalViewers": 19200,
+      "activeStreams": 92,
+      "viewersPerStream": 208.7,
+      "streamerScore": 88.4
+    },
+    {
+      "igdbId": "119133",
+      "twitchGameId": "512953",
+      "title": "Elden Ring",
+      "titleJa": "エルデンリング",
+      "boxArtUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+      "totalViewers": 34500,
+      "activeStreams": 164,
+      "viewersPerStream": 210.4,
+      "streamerScore": 86.9
+    },
+    {
+      "igdbId": "228530",
+      "twitchGameId": "2146970888",
+      "title": "Hades II",
+      "titleJa": "ハデス II",
+      "boxArtUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/header.jpg",
+      "totalViewers": 11800,
+      "activeStreams": 54,
+      "viewersPerStream": 218.5,
+      "streamerScore": 86.7
+    },
+    {
+      "igdbId": "250616",
+      "twitchGameId": "766571430",
+      "title": "Helldivers 2",
+      "titleJa": "ヘルダイバー2",
+      "boxArtUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
+      "totalViewers": 14700,
+      "activeStreams": 84,
+      "viewersPerStream": 175,
+      "streamerScore": 86.6
+    },
+    {
+      "igdbId": "17000",
+      "twitchGameId": "490744",
+      "title": "Stardew Valley",
+      "titleJa": "スターデューバレー",
+      "boxArtUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+      "totalViewers": 12900,
+      "activeStreams": 76,
+      "viewersPerStream": 169.7,
+      "streamerScore": 86
+    },
+    {
+      "igdbId": "151665",
+      "twitchGameId": "1337412928",
+      "title": "Palworld",
+      "titleJa": "パルワールド",
+      "boxArtUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/header.jpg",
+      "totalViewers": 21500,
+      "activeStreams": 128,
+      "viewersPerStream": 168,
+      "streamerScore": 85.9
+    },
+    {
+      "igdbId": "252826",
+      "twitchGameId": "1708758711",
+      "title": "Metaphor: ReFantazio",
+      "titleJa": "メタファー：リファンタジオ",
+      "boxArtUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679460/header.jpg",
+      "totalViewers": 9800,
+      "activeStreams": 48,
+      "viewersPerStream": 204.2,
+      "streamerScore": 85
+    }
+  ],
+  "updatedAt": "2026-12-13T01:41:40.397Z"
+}
