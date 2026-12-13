@@ -7,11 +7,20 @@ const __dirname = path.dirname(__filename);
 const OUTPUT_PATH = path.resolve(__dirname, '../public/data/games.json');
 
 const REQUEST_SLEEP_MS = 350;
+const IGDB_PAGE_LIMIT = 500;
+const IGDB_OFFSETS = [0, 500, 1000, 1500, 2000, 2500];
+const STEAM_STORE_SLEEP_MS = 1500;
+const STEAM_PLAYERS_SLEEP_MS = 250;
+const HTTP_TIMEOUT_MS = 15000;
+const BATCH_SAFE_DEADLINE_MS = (27 * 60 + 30) * 1000; // 27分30秒
 const TWITCH_TOP_GAMES_LIMIT = 50;
 const TWITCH_STREAM_CANDIDATE_LIMIT = 25;
 const TWITCH_STREAM_MAX_PAGES = 5;
 const MIN_STREAMER_TOTAL_VIEWERS = 500;
 const STREAMER_TRENDS_TOP_COUNT = 10;
+
+const JAPANESE_CHAR_REGEX = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/;
+const JAPANESE_KANA_REGEX = /[\u3040-\u309F\u30A0-\u30FF]/;
 
 const NON_GAME_CATEGORY_BLACKLIST = new Set(
   [
@@ -73,6 +82,81 @@ const PLATFORM_NORMALIZE_MAP = {
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function isApproachingDeadline(batchStartTime) {
+  return Date.now() - batchStartTime >= BATCH_SAFE_DEADLINE_MS;
+}
+
+export function containsJapanese(text) {
+  if (typeof text !== 'string') return false;
+  return JAPANESE_CHAR_REGEX.test(text);
+}
+
+/**
+ * IGDB の alternative_names.name から日本語タイトル候補を抽出する。
+ * ひらがな・カタカナを含む候補を最優先し、なければ漢字を含む候補を返す。
+ */
+export function extractJapaneseAlternativeName(alternativeNames) {
+  if (!Array.isArray(alternativeNames)) return null;
+
+  let kanjiCandidate = null;
+  for (const entry of alternativeNames) {
+    const name = typeof entry?.name === 'string' ? entry.name.trim() : '';
+    if (!name) continue;
+    if (JAPANESE_KANA_REGEX.test(name)) {
+      return name;
+    }
+    if (!kanjiCandidate && JAPANESE_CHAR_REGEX.test(name)) {
+      kanjiCandidate = name;
+    }
+  }
+
+  return kanjiCandidate;
+}
+
+/**
+ * キャッシュ内に日本語タイトルおよび日本語概要が存在するか判定する。
+ * 前回タイムアウトやエラーで英語原文のままフォールバック保存されたケースは再取得対象とする。
+ */
+function hasCachedSteamJa(cachedGame) {
+  if (!cachedGame) return false;
+  const titleJa = typeof cachedGame.titleJa === 'string' ? cachedGame.titleJa.trim() : '';
+  const summaryJa = typeof cachedGame.summaryJa === 'string' ? cachedGame.summaryJa.trim() : '';
+  if (!titleJa || !summaryJa) return false;
+
+  if (containsJapanese(titleJa) || containsJapanese(summaryJa)) {
+    return true;
+  }
+
+  const title = typeof cachedGame.title === 'string' ? cachedGame.title.trim() : '';
+  const summary = typeof cachedGame.summary === 'string' ? cachedGame.summary.trim() : '';
+  return titleJa !== title || summaryJa !== summary;
+}
+
+async function loadExistingCache() {
+  try {
+    const raw = await fs.readFile(OUTPUT_PATH, 'utf-8');
+    const parsed = JSON.parse(raw);
+    const gamesMap = new Map();
+    if (Array.isArray(parsed?.games)) {
+      for (const game of parsed.games) {
+        if (game?.id) {
+          gamesMap.set(String(game.id), game);
+        }
+      }
+    }
+    const streamerTrends = Array.isArray(parsed?.streamerTrends) ? parsed.streamerTrends : [];
+    console.log(
+      `[fetch-games] Loaded existing cache from ${OUTPUT_PATH}: ${gamesMap.size} games, ${streamerTrends.length} streamerTrends.`
+    );
+    return { gamesMap, streamerTrends };
+  } catch (error) {
+    if (error?.code !== 'ENOENT') {
+      console.warn(`[fetch-games] Failed to load existing cache (${error.message}). Starting fresh.`);
+    }
+    return { gamesMap: new Map(), streamerTrends: [] };
+  }
 }
 
 function stripHtml(text) {
@@ -166,12 +250,14 @@ async function getTwitchAccessToken(clientId, clientSecret) {
   return data.access_token;
 }
 
-async function fetchIgdbGames(clientId, accessToken, limit = 40) {
+async function fetchIgdbGamesPage(clientId, accessToken, offset, limit = IGDB_PAGE_LIMIT) {
+  const recentReleaseThreshold = Math.floor(Date.now() / 1000) - 365 * 24 * 60 * 60;
   const query = [
-    'fields id, name, summary, genres.name, platforms.name, first_release_date, total_rating, total_rating_count, hypes, cover.image_id, external_games.category, external_games.uid, websites.category, websites.url;',
-    'where version_parent = null & cover != null & (hypes >= 20 | total_rating_count >= 50);',
+    'fields id, name, alternative_names.name, summary, genres.name, platforms.name, first_release_date, total_rating, total_rating_count, hypes, cover.image_id, external_games.category, external_games.uid, websites.category, websites.url;',
+    `where version_parent = null & cover != null & (hypes >= 10 | total_rating_count >= 30 | (first_release_date >= ${recentReleaseThreshold} & (hypes >= 3 | total_rating_count >= 5)));`,
     'sort hypes desc;',
     `limit ${limit};`,
+    `offset ${offset};`,
   ].join('\n');
 
   const res = await fetch('https://api.igdb.com/v4/games', {
@@ -182,13 +268,66 @@ async function fetchIgdbGames(clientId, accessToken, limit = 40) {
       'Content-Type': 'text/plain',
     },
     body: query,
+    signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
   });
 
   if (!res.ok) {
-    throw new Error(`IGDB /v4/games failed: ${res.status} ${res.statusText}`);
+    throw new Error(`IGDB /v4/games (offset=${offset}) failed: ${res.status} ${res.statusText}`);
   }
 
   return res.json();
+}
+
+async function fetchIgdbGames(clientId, accessToken, batchStartTime) {
+  const allGames = [];
+  const seenIds = new Set();
+
+  for (let i = 0; i < IGDB_OFFSETS.length; i += 1) {
+    const offset = IGDB_OFFSETS[i];
+    if (isApproachingDeadline(batchStartTime)) {
+      console.warn(
+        `[fetch-games] Reached safe time limit (27m30s) during IGDB pagination at offset=${offset}. Continuing with ${allGames.length} games.`
+      );
+      break;
+    }
+
+    let pageGames;
+    try {
+      pageGames = await fetchIgdbGamesPage(clientId, accessToken, offset, IGDB_PAGE_LIMIT);
+    } catch (error) {
+      if (offset === 0) {
+        throw error;
+      }
+      console.warn(
+        `[fetch-games] IGDB pagination failed at offset=${offset} (${error.message}). Continuing with ${allGames.length} games.`
+      );
+      break;
+    }
+
+    if (!Array.isArray(pageGames) || pageGames.length === 0) {
+      break;
+    }
+
+    for (const game of pageGames) {
+      if (game?.id == null || seenIds.has(game.id)) continue;
+      seenIds.add(game.id);
+      allGames.push(game);
+    }
+
+    console.log(
+      `[fetch-games] IGDB page offset=${offset}: fetched ${pageGames.length} games (total unique: ${allGames.length})`
+    );
+
+    if (pageGames.length < IGDB_PAGE_LIMIT) {
+      break;
+    }
+
+    if (i < IGDB_OFFSETS.length - 1) {
+      await sleep(REQUEST_SLEEP_MS);
+    }
+  }
+
+  return allGames;
 }
 
 function extractSteamAppId(externalGames) {
@@ -201,14 +340,19 @@ function extractSteamAppId(externalGames) {
 async function fetchSteamCurrentPlayers(appId) {
   try {
     const url = `https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=${encodeURIComponent(appId)}`;
-    const res = await fetch(url);
+    const res = await fetch(url, { signal: AbortSignal.timeout(HTTP_TIMEOUT_MS) });
+    if (res.status === 429) {
+      console.warn(`[fetch-games] Steam GetNumberOfCurrentPlayers rate limited (429) for appId=${appId}. Skipping.`);
+      return null;
+    }
     if (!res.ok) return null;
     const data = await res.json();
     if (data?.response?.result === 1 && typeof data.response.player_count === 'number') {
       return data.response.player_count;
     }
     return null;
-  } catch {
+  } catch (error) {
+    console.warn(`[fetch-games] Steam GetNumberOfCurrentPlayers error for appId=${appId}: ${error.message}`);
     return null;
   }
 }
@@ -216,7 +360,11 @@ async function fetchSteamCurrentPlayers(appId) {
 async function fetchSteamStoreDetailsJa(appId) {
   try {
     const url = `https://store.steampowered.com/api/appdetails?appids=${encodeURIComponent(appId)}&l=japanese`;
-    const res = await fetch(url);
+    const res = await fetch(url, { signal: AbortSignal.timeout(HTTP_TIMEOUT_MS) });
+    if (res.status === 429) {
+      console.warn(`[fetch-games] Steam appdetails rate limited (429) for appId=${appId}. Skipping.`);
+      return null;
+    }
     if (!res.ok) return null;
     const json = await res.json();
     const entry = json?.[appId];
@@ -226,7 +374,8 @@ async function fetchSteamStoreDetailsJa(appId) {
       summaryJa: stripHtml(entry.data.short_description || ''),
       headerImage: entry.data.header_image || null,
     };
-  } catch {
+  } catch (error) {
+    console.warn(`[fetch-games] Steam appdetails error for appId=${appId}: ${error.message}`);
     return null;
   }
 }
@@ -234,13 +383,18 @@ async function fetchSteamStoreDetailsJa(appId) {
 async function fetchSteamReviewLabel(appId) {
   try {
     const url = `https://store.steampowered.com/appreviews/${encodeURIComponent(appId)}?json=1&language=all&purchase_type=all&num_per_page=0`;
-    const res = await fetch(url);
+    const res = await fetch(url, { signal: AbortSignal.timeout(HTTP_TIMEOUT_MS) });
+    if (res.status === 429) {
+      console.warn(`[fetch-games] Steam appreviews rate limited (429) for appId=${appId}. Skipping.`);
+      return null;
+    }
     if (!res.ok) return null;
     const json = await res.json();
     const desc = json?.query_summary?.review_score_desc;
     if (!desc) return null;
     return STEAM_REVIEW_LABELS_JA[desc] ?? desc;
-  } catch {
+  } catch (error) {
+    console.warn(`[fetch-games] Steam appreviews error for appId=${appId}: ${error.message}`);
     return null;
   }
 }
@@ -285,36 +439,80 @@ function formatUnixDate(unixSeconds) {
   return date.toISOString().slice(0, 10);
 }
 
-async function fetchLiveGames(clientId, accessToken) {
-  console.log('[fetch-games] Fetching trending games from IGDB (/v4/games)...');
-  const igdbGames = await fetchIgdbGames(clientId, accessToken, 40);
-  console.log(`[fetch-games] Retrieved ${igdbGames.length} games from IGDB. Merging Steam data...`);
+async function fetchLiveGames(clientId, accessToken, existingGamesMap, batchStartTime) {
+  console.log('[fetch-games] Fetching trending games from IGDB (/v4/games, up to 3,000 items)...');
+  const igdbGames = await fetchIgdbGames(clientId, accessToken, batchStartTime);
+  console.log(`[fetch-games] Retrieved ${igdbGames.length} games from IGDB. Merging Steam data & cache...`);
 
   const results = [];
+  let cacheHitCount = 0;
+  let steamStoreFetchedCount = 0;
+  let steamPlayersFetchedCount = 0;
+  let deadlineReachedLogged = false;
 
-  for (const game of igdbGames) {
+  for (let i = 0; i < igdbGames.length; i += 1) {
+    const game = igdbGames[i];
+    const gameId = `igdb-${game.id}`;
+    const cachedGame = existingGamesMap.get(gameId) ?? null;
     const steamAppId = extractSteamAppId(game.external_games);
-    let currentPlayers = null;
-    let titleJa = game.name;
-    let summaryJa = game.summary || '';
-    let steamReviewLabel = null;
+    const altTitleJa = extractJapaneseAlternativeName(game.alternative_names);
+
+    let currentPlayers = cachedGame?.currentPlayers ?? null;
+    let titleJa =
+      (cachedGame?.titleJa && containsJapanese(cachedGame.titleJa) ? cachedGame.titleJa : null) ||
+      altTitleJa ||
+      cachedGame?.titleJa ||
+      game.name;
+    let summaryJa = cachedGame?.summaryJa || game.summary || '';
+    let steamReviewLabel = cachedGame?.steamReviewLabel ?? null;
     let steamHeaderImage = null;
 
-    if (steamAppId) {
-      const [players, storeJa, reviewLabel] = await Promise.all([
-        fetchSteamCurrentPlayers(steamAppId),
-        fetchSteamStoreDetailsJa(steamAppId),
-        fetchSteamReviewLabel(steamAppId),
-      ]);
+    const deadlineReached = isApproachingDeadline(batchStartTime);
+    if (deadlineReached && !deadlineReachedLogged) {
+      deadlineReachedLogged = true;
+      console.warn(
+        `[fetch-games] Reached safe time limit (27m30s) at ${i}/${igdbGames.length}. Stopping further Steam API requests and finalizing merged data.`
+      );
+    }
 
-      currentPlayers = players;
-      if (storeJa?.titleJa) titleJa = storeJa.titleJa;
-      if (storeJa?.summaryJa) summaryJa = storeJa.summaryJa;
-      if (storeJa?.headerImage) steamHeaderImage = storeJa.headerImage;
-      steamReviewLabel = reviewLabel;
+    if (steamAppId && !deadlineReached) {
+      // 1. Steam Web API (GetNumberOfCurrentPlayers): 毎回最新値へ更新（リクエスト間 250ms スリープ）
+      const players = await fetchSteamCurrentPlayers(steamAppId);
+      steamPlayersFetchedCount += 1;
+      if (players != null) {
+        currentPlayers = players;
+      }
+      await sleep(STEAM_PLAYERS_SLEEP_MS);
 
-      // Steam API のレート制限に配慮して 300ms 以上スリープ
-      await sleep(REQUEST_SLEEP_MS);
+      // 2. Steam Store API (appdetails?l=japanese): キャッシュに日本語タイトル・概要があればスキップ
+      if (hasCachedSteamJa(cachedGame)) {
+        cacheHitCount += 1;
+        titleJa = cachedGame.titleJa;
+        summaryJa = cachedGame.summaryJa;
+        steamReviewLabel = cachedGame.steamReviewLabel ?? null;
+      } else if (!isApproachingDeadline(batchStartTime)) {
+        const storeJa = await fetchSteamStoreDetailsJa(steamAppId);
+        steamStoreFetchedCount += 1;
+
+        if (storeJa?.titleJa) titleJa = storeJa.titleJa;
+        if (storeJa?.summaryJa) summaryJa = storeJa.summaryJa;
+        if (storeJa?.headerImage) steamHeaderImage = storeJa.headerImage;
+
+        if (steamReviewLabel == null && !isApproachingDeadline(batchStartTime)) {
+          const reviewLabel = await fetchSteamReviewLabel(steamAppId);
+          if (reviewLabel) {
+            steamReviewLabel = reviewLabel;
+          }
+        }
+
+        // Steam Store API のレート制限（429エラー）防止のため 1500ms スリープ
+        await sleep(STEAM_STORE_SLEEP_MS);
+      } else if (!deadlineReachedLogged) {
+        deadlineReachedLogged = true;
+        console.warn(
+          `[fetch-games] Reached safe time limit (27m30s) at ${i}/${igdbGames.length}. Stopping further Steam API requests and finalizing merged data.`
+        );
+      }
     }
 
     const rating =
@@ -324,10 +522,10 @@ async function fetchLiveGames(clientId, accessToken) {
 
     const coverUrl = game.cover?.image_id
       ? `https://images.igdb.com/igdb/image/upload/t_cover_big/${game.cover.image_id}.jpg`
-      : steamHeaderImage || '';
+      : steamHeaderImage || cachedGame?.coverUrl || '';
 
     const item = {
-      id: `igdb-${game.id}`,
+      id: gameId,
       title: game.name,
       titleJa,
       summary: game.summary || '',
@@ -346,6 +544,13 @@ async function fetchLiveGames(clientId, accessToken) {
     };
 
     results.push(item);
+
+    if ((i + 1) % 100 === 0 || i + 1 === igdbGames.length) {
+      const elapsedSec = Math.round((Date.now() - batchStartTime) / 1000);
+      console.log(
+        `[fetch-games] Progress: ${i + 1}/${igdbGames.length} games processed (elapsed=${elapsedSec}s, cacheHit=${cacheHitCount}, steamStoreFetched=${steamStoreFetchedCount}, steamPlayersFetched=${steamPlayersFetchedCount})`
+      );
+    }
   }
 
   return results.sort((a, b) => b.trendScore - a.trendScore);
@@ -445,7 +650,14 @@ async function fetchTwitchStreamsStatsForGame(
   return { totalViewers, activeStreams };
 }
 
-async function fetchTwitchStreamerTrends(clientId, accessToken, games) {
+async function fetchTwitchStreamerTrends(clientId, accessToken, games, batchStartTime) {
+  if (isApproachingDeadline(batchStartTime)) {
+    console.warn(
+      '[fetch-games] Safe time limit (27m30s) already reached. Skipping Twitch streamer trends fetch.'
+    );
+    return [];
+  }
+
   console.log('[fetch-games] Fetching top categories from Twitch Helix (/helix/games/top)...');
   const topCategories = await fetchTwitchTopGames(clientId, accessToken, TWITCH_TOP_GAMES_LIMIT);
   const gameCategories = topCategories
@@ -460,6 +672,13 @@ async function fetchTwitchStreamerTrends(clientId, accessToken, games) {
   const candidates = [];
 
   for (const category of gameCategories) {
+    if (isApproachingDeadline(batchStartTime)) {
+      console.warn(
+        `[fetch-games] Reached safe time limit (27m30s) during Twitch streamer trends fetch (${candidates.length} collected).`
+      );
+      break;
+    }
+
     try {
       const { totalViewers, activeStreams } = await fetchTwitchStreamsStatsForGame(
         clientId,
@@ -1334,8 +1553,11 @@ function buildFallbackDummyStreamerTrends(games) {
 }
 
 async function main() {
+  const batchStartTime = Date.now();
   const clientId = process.env.TWITCH_CLIENT_ID?.trim();
   const clientSecret = process.env.TWITCH_CLIENT_SECRET?.trim();
+  const { gamesMap: existingGamesMap, streamerTrends: existingStreamerTrends } =
+    await loadExistingCache();
 
   let games;
   let streamerTrends;
@@ -1360,7 +1582,7 @@ async function main() {
 
     if (accessToken) {
       try {
-        games = await fetchLiveGames(clientId, accessToken);
+        games = await fetchLiveGames(clientId, accessToken, existingGamesMap, batchStartTime);
         if (!games.length) {
           console.warn('[fetch-games] IGDB returned 0 games. Falling back to dummy games.');
           games = buildFallbackDummyGames();
@@ -1372,17 +1594,36 @@ async function main() {
       }
 
       try {
-        streamerTrends = await fetchTwitchStreamerTrends(clientId, accessToken, games);
+        streamerTrends = await fetchTwitchStreamerTrends(
+          clientId,
+          accessToken,
+          games,
+          batchStartTime
+        );
         if (!streamerTrends.length) {
-          console.warn(
-            '[fetch-games] Twitch returned 0 streamer trends. Falling back to dummy streamer trends.'
-          );
-          streamerTrends = buildFallbackDummyStreamerTrends(games);
+          if (existingStreamerTrends.length > 0) {
+            console.warn(
+              `[fetch-games] Reusing ${existingStreamerTrends.length} cached streamer trends.`
+            );
+            streamerTrends = existingStreamerTrends;
+          } else {
+            console.warn(
+              '[fetch-games] Twitch returned 0 streamer trends. Falling back to dummy streamer trends.'
+            );
+            streamerTrends = buildFallbackDummyStreamerTrends(games);
+          }
         }
       } catch (error) {
         console.error('[fetch-games] Live Twitch streamer trends fetch failed:', error);
-        console.warn('[fetch-games] Falling back to dummy streamer trends (10 items).');
-        streamerTrends = buildFallbackDummyStreamerTrends(games);
+        if (existingStreamerTrends.length > 0) {
+          console.warn(
+            `[fetch-games] Reusing ${existingStreamerTrends.length} cached streamer trends.`
+          );
+          streamerTrends = existingStreamerTrends;
+        } else {
+          console.warn('[fetch-games] Falling back to dummy streamer trends (10 items).');
+          streamerTrends = buildFallbackDummyStreamerTrends(games);
+        }
       }
     }
   }
@@ -1395,8 +1636,9 @@ async function main() {
 
   await fs.mkdir(path.dirname(OUTPUT_PATH), { recursive: true });
   await fs.writeFile(OUTPUT_PATH, `${JSON.stringify(payload, null, 2)}\n`, 'utf-8');
+  const elapsedSec = Math.round((Date.now() - batchStartTime) / 1000);
   console.log(
-    `[fetch-games] Wrote ${games.length} games and ${streamerTrends.length} streamerTrends to ${OUTPUT_PATH}`
+    `[fetch-games] Wrote ${games.length} games and ${streamerTrends.length} streamerTrends to ${OUTPUT_PATH} (elapsed=${elapsedSec}s)`
   );
 }
 

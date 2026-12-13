@@ -30,6 +30,7 @@ import {
 
 const DATA_URL = './data/games.json';
 const THEME_STORAGE_KEY = 'hotgames-theme';
+const PAGE_SIZE = 48;
 
 type ThemeMode = 'light' | 'dark';
 
@@ -60,6 +61,7 @@ export function App() {
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedGame, setSelectedGame] = useState<GameItem | null>(null);
   const [highlightedIgdbId, setHighlightedIgdbId] = useState<string | null>(null);
+  const [displayCount, setDisplayCount] = useState<number>(PAGE_SIZE);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -189,6 +191,10 @@ export function App() {
     [games, mode, searchQuery]
   );
 
+  useEffect(() => {
+    setDisplayCount(PAGE_SIZE);
+  }, [mode, selectedPlatforms, selectedGenre, releasePeriod, sortBy, searchQuery]);
+
   const modeCounts = useMemo<Record<DashboardMode, number>>(
     () => ({
       trend: games.filter((g) => matchesDashboardMode(g, 'trend')).length,
@@ -211,6 +217,13 @@ export function App() {
       }),
     [games, mode, selectedPlatforms, selectedGenre, releasePeriod, sortBy, searchQuery]
   );
+
+  const visibleGames = useMemo(
+    () => filteredGames.slice(0, displayCount),
+    [filteredGames, displayCount]
+  );
+
+  const remainingCount = Math.max(0, filteredGames.length - visibleGames.length);
 
   const totalSteamPlayers = useMemo(
     () => games.reduce((sum, g) => sum + (g.currentPlayers ?? 0), 0),
@@ -403,9 +416,23 @@ export function App() {
                 )}
               </div>
             ) : (
-              <section aria-label={`${activeModeConfig.label}のゲーム一覧`}>
+              <section aria-label={`${activeModeConfig.label}のゲーム一覧`} className="space-y-4">
+                <div className="flex items-center justify-between text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+                  <p>
+                    全{' '}
+                    <strong className="font-semibold text-slate-900 dark:text-white">
+                      {formatNumber(filteredGames.length)}
+                    </strong>{' '}
+                    件中{' '}
+                    <strong className="font-semibold text-slate-900 dark:text-white">
+                      {formatNumber(visibleGames.length)}
+                    </strong>{' '}
+                    件を表示
+                  </p>
+                </div>
+
                 <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
-                  {filteredGames.map((game, index) => (
+                  {visibleGames.map((game, index) => (
                     <GameCard
                       key={game.id}
                       game={game}
@@ -416,6 +443,18 @@ export function App() {
                     />
                   ))}
                 </div>
+
+                {remainingCount > 0 && (
+                  <div className="pt-2 flex justify-center">
+                    <button
+                      type="button"
+                      onClick={() => setDisplayCount((prev) => prev + PAGE_SIZE)}
+                      className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-800 dark:bg-slate-900 dark:hover:bg-slate-800 dark:border-slate-700 dark:text-slate-100 text-sm font-semibold shadow-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+                    >
+                      さらに表示する（残り{formatNumber(remainingCount)}件）
+                    </button>
+                  </div>
+                )}
               </section>
             )}
           </div>
