@@ -17,7 +17,7 @@
       ],
       "releaseDate": "2026-11-19",
       "rating": 95.9,
-      "ratingCount": 466,
+      "ratingCount": 468,
       "hypes": 1584,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -49,7 +49,7 @@
       ],
       "releaseDate": "2020-12-10",
       "rating": 79.3,
-      "ratingCount": 1722,
+      "ratingCount": 1723,
       "hypes": 1038,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -77,7 +77,7 @@
       ],
       "releaseDate": "2020-06-19",
       "rating": 92.8,
-      "ratingCount": 1876,
+      "ratingCount": 1877,
       "hypes": 326,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -130,7 +130,7 @@
       ],
       "releaseDate": "2018-10-26",
       "rating": 93.7,
-      "ratingCount": 4023,
+      "ratingCount": 4025,
       "hypes": 257,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -223,11 +223,11 @@
       ],
       "releaseDate": "2013-08-30",
       "rating": 86.6,
-      "ratingCount": 102,
+      "ratingCount": 101,
       "hypes": 594,
       "currentPlayers": null,
       "steamReviewLabel": null,
-      "trendScore": 81.1,
+      "trendScore": 81,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe18g.jpg",
       "storeUrls": {}
     },
@@ -250,7 +250,7 @@
       ],
       "releaseDate": "2024-12-05",
       "rating": 76.4,
-      "ratingCount": 124,
+      "ratingCount": 125,
       "hypes": 894,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -281,7 +281,7 @@
       ],
       "releaseDate": "2015-05-19",
       "rating": 92.7,
-      "ratingCount": 5616,
+      "ratingCount": 5617,
       "hypes": 179,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -394,7 +394,7 @@
       ],
       "releaseDate": "2022-02-18",
       "rating": 88.6,
-      "ratingCount": 400,
+      "ratingCount": 401,
       "hypes": 173,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -448,7 +448,7 @@
       ],
       "releaseDate": "2022-02-25",
       "rating": 95.2,
-      "ratingCount": 2408,
+      "ratingCount": 2409,
       "hypes": 96,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -475,8 +475,8 @@
         "PC"
       ],
       "releaseDate": "2019-11-08",
-      "rating": 85.2,
-      "ratingCount": 937,
+      "rating": 85.1,
+      "ratingCount": 938,
       "hypes": 172,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -505,7 +505,7 @@
       ],
       "releaseDate": "2025-04-24",
       "rating": 89.5,
-      "ratingCount": 1038,
+      "ratingCount": 1040,
       "hypes": 131,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -561,7 +561,7 @@
       ],
       "releaseDate": "2026-05-27",
       "rating": 82,
-      "ratingCount": 223,
+      "ratingCount": 224,
       "hypes": 289,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -646,7 +646,7 @@
       ],
       "releaseDate": "2018-04-20",
       "rating": 94,
-      "ratingCount": 3722,
+      "ratingCount": 3723,
       "hypes": 92,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -903,7 +903,7 @@
       ],
       "releaseDate": "2020-03-19",
       "rating": 85.3,
-      "ratingCount": 792,
+      "ratingCount": 793,
       "hypes": 124,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -1018,12 +1018,12 @@
         "PS5"
       ],
       "releaseDate": "2017-02-28",
-      "rating": 88.1,
-      "ratingCount": 2531,
+      "rating": 88,
+      "ratingCount": 2532,
       "hypes": 95,
       "currentPlayers": null,
       "steamReviewLabel": null,
-      "trendScore": 74,
+      "trendScore": 73.9,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2una.jpg",
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/221727"
@@ -1350,7 +1350,7 @@
       ],
       "releaseDate": "2016-05-10",
       "rating": 91.8,
-      "ratingCount": 2733,
+      "ratingCount": 2734,
       "hypes": 64,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -1438,40 +1438,15 @@
       ],
       "releaseDate": "2026-09-03",
       "rating": 82.6,
-      "ratingCount": 64,
+      "ratingCount": 65,
       "hypes": 272,
       "currentPlayers": null,
       "steamReviewLabel": null,
-      "trendScore": 72,
+      "trendScore": 72.1,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob7ym.jpg",
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/10013855",
         "xbox": "https://www.xbox.com/en-us/games/store/the-blood-of-dawnwalker/9MVWT39J9R2C"
-      }
-    },
-    {
-      "id": "igdb-405460",
-      "title": "The Legend of Zelda: Ocarina of Time",
-      "titleJa": "The Legend of Zelda: Ocarina of Time",
-      "summary": "The evil Ganondorf is scheming to steal the mythical Triforce from the Sacred Realm and take over the world. Now Link must become the hero of time and save the kingdom in this classic tale, built from the ground up for the Nintendo Switch 2 system.",
-      "summaryJa": "The evil Ganondorf is scheming to steal the mythical Triforce from the Sacred Realm and take over the world. Now Link must become the hero of time and save the kingdom in this classic tale, built from the ground up for the Nintendo Switch 2 system.",
-      "genres": [
-        "Puzzle",
-        "Adventure"
-      ],
-      "platforms": [
-        "Nintendo Switch 2"
-      ],
-      "releaseDate": "2026-11-05",
-      "rating": 98,
-      "ratingCount": 127,
-      "hypes": 85,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 71.8,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv5r.jpg",
-      "storeUrls": {
-        "nintendo": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/"
       }
     },
     {
@@ -1527,6 +1502,31 @@
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/10007134",
         "xbox": "https://www.xbox.com/en-US/games/store/mafia-the-old-country/9P834N9S4LL0"
+      }
+    },
+    {
+      "id": "igdb-405460",
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "titleJa": "The Legend of Zelda: Ocarina of Time",
+      "summary": "The evil Ganondorf is scheming to steal the mythical Triforce from the Sacred Realm and take over the world. Now Link must become the hero of time and save the kingdom in this classic tale, built from the ground up for the Nintendo Switch 2 system.",
+      "summaryJa": "The evil Ganondorf is scheming to steal the mythical Triforce from the Sacred Realm and take over the world. Now Link must become the hero of time and save the kingdom in this classic tale, built from the ground up for the Nintendo Switch 2 system.",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "platforms": [
+        "Nintendo Switch 2"
+      ],
+      "releaseDate": "2026-11-05",
+      "rating": 97.6,
+      "ratingCount": 128,
+      "hypes": 85,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 71.7,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv5r.jpg",
+      "storeUrls": {
+        "nintendo": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/"
       }
     },
     {
@@ -1891,12 +1891,12 @@
         "Switch"
       ],
       "releaseDate": "2021-04-01",
-      "rating": 72.8,
-      "ratingCount": 128,
+      "rating": 72.5,
+      "ratingCount": 129,
       "hypes": 282,
       "currentPlayers": null,
       "steamReviewLabel": null,
-      "trendScore": 70.9,
+      "trendScore": 70.8,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsv7.jpg",
       "storeUrls": {
         "xbox": "https://www.xbox.com/en-us/games/store/totally-accurate-battle-simulator/9PC4RWP34M2D",
@@ -1982,7 +1982,7 @@
       ],
       "releaseDate": "2023-08-03",
       "rating": 94.9,
-      "ratingCount": 1721,
+      "ratingCount": 1723,
       "hypes": 39,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -2289,35 +2289,6 @@
       }
     },
     {
-      "id": "igdb-103329",
-      "title": "Control",
-      "titleJa": "Control",
-      "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
-      "summaryJa": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "platforms": [
-        "Google Stadia",
-        "Xbox",
-        "PS4",
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2019-08-27",
-      "rating": 83.3,
-      "ratingCount": 1003,
-      "hypes": 63,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 68.8,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2evj.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/control/BZ6W9LRPC26W"
-      }
-    },
-    {
       "id": "igdb-325602",
       "title": "Onimusha: Way of the Sword",
       "titleJa": "Onimusha: Way of the Sword",
@@ -2336,16 +2307,45 @@
       ],
       "releaseDate": "2026-09-04",
       "rating": 85.4,
-      "ratingCount": 42,
+      "ratingCount": 43,
       "hypes": 187,
       "currentPlayers": null,
       "steamReviewLabel": null,
-      "trendScore": 68.7,
+      "trendScore": 68.8,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocdt3.jpg",
       "storeUrls": {
         "xbox": "https://www.xbox.com/en-us/games/store/onimusha-way-of-the-sword/9pjmhtrc9wkb",
         "playstation": "https://store.playstation.com/en-us/concept/10013248",
         "nintendo": "https://www.nintendo.com/us/store/products/onimusha-way-of-the-sword-switch-2/"
+      }
+    },
+    {
+      "id": "igdb-103329",
+      "title": "Control",
+      "titleJa": "Control",
+      "summary": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
+      "summaryJa": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "platforms": [
+        "Google Stadia",
+        "Xbox",
+        "PS4",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2019-08-27",
+      "rating": 83.3,
+      "ratingCount": 1004,
+      "hypes": 63,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 68.8,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2evj.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/control/BZ6W9LRPC26W"
       }
     },
     {
@@ -2398,7 +2398,7 @@
       ],
       "releaseDate": "2016-09-15",
       "rating": 93,
-      "ratingCount": 1150,
+      "ratingCount": 1151,
       "hypes": 34,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -2516,7 +2516,7 @@
       ],
       "releaseDate": "2019-11-15",
       "rating": 81.9,
-      "ratingCount": 1073,
+      "ratingCount": 1074,
       "hypes": 64,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -3234,7 +3234,7 @@
       ],
       "releaseDate": "2022-07-19",
       "rating": 83.2,
-      "ratingCount": 778,
+      "ratingCount": 779,
       "hypes": 45,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -3291,7 +3291,7 @@
       ],
       "releaseDate": "2024-09-06",
       "rating": 92.3,
-      "ratingCount": 186,
+      "ratingCount": 187,
       "hypes": 43,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -3800,7 +3800,7 @@
       ],
       "releaseDate": "2017-05-04",
       "rating": 78.2,
-      "ratingCount": 721,
+      "ratingCount": 723,
       "hypes": 49,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -3859,7 +3859,7 @@
       ],
       "releaseDate": "2018-03-20",
       "rating": 68.9,
-      "ratingCount": 313,
+      "ratingCount": 314,
       "hypes": 102,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -3979,7 +3979,7 @@
       ],
       "releaseDate": "2015-11-17",
       "rating": 68.2,
-      "ratingCount": 468,
+      "ratingCount": 469,
       "hypes": 89,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -4640,7 +4640,7 @@
       ],
       "releaseDate": "2019-05-14",
       "rating": 80.6,
-      "ratingCount": 840,
+      "ratingCount": 842,
       "hypes": 31,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -4809,7 +4809,7 @@
       ],
       "releaseDate": "2025-06-04",
       "rating": 84.1,
-      "ratingCount": 106,
+      "ratingCount": 107,
       "hypes": 50,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -4919,7 +4919,7 @@
       ],
       "releaseDate": "2017-11-17",
       "rating": 71.1,
-      "ratingCount": 590,
+      "ratingCount": 592,
       "hypes": 51,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -4950,7 +4950,7 @@
       ],
       "releaseDate": "2025-04-10",
       "rating": 89.1,
-      "ratingCount": 139,
+      "ratingCount": 140,
       "hypes": 33,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -5046,35 +5046,6 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wzc.jpg",
       "storeUrls": {
         "nintendo": "https://www.nintendo.com/us/store/products/pokemon-legends-z-a-switch/"
-      }
-    },
-    {
-      "id": "igdb-403310",
-      "title": "Call of Duty: Modern Warfare 4",
-      "titleJa": "Call of Duty: Modern Warfare 4",
-      "summary": "Call of Duty: Modern Warfare 4 is a first-person shooter and the follow-up to Modern Warfare III (2023), continuing the rebooted Modern Warfare storyline. The campaign is set during a North Korean invasion of South Korea and features dual perspectives: a young South Korean soldier named Private Park facing his first combat deployment, and Captain Price operating outside official channels on a personal mission. The game also includes multiplayer with 6v6 core maps, large-scale vehicle combat maps, and a dynamic map system called Kill Block that reshapes layouts between rounds. A DMZ extraction mode is also featured. The game is released exclusively on current-generation platforms and PC.",
-      "summaryJa": "Call of Duty: Modern Warfare 4 is a first-person shooter and the follow-up to Modern Warfare III (2023), continuing the rebooted Modern Warfare storyline. The campaign is set during a North Korean invasion of South Korea and features dual perspectives: a young South Korean soldier named Private Park facing his first combat deployment, and Captain Price operating outside official channels on a personal mission. The game also includes multiplayer with 6v6 core maps, large-scale vehicle combat maps, and a dynamic map system called Kill Block that reshapes layouts between rounds. A DMZ extraction mode is also featured. The game is released exclusively on current-generation platforms and PC.",
-      "genres": [
-        "Shooter"
-      ],
-      "platforms": [
-        "Xbox",
-        "Nintendo Switch 2",
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2026-10-23",
-      "rating": 83.3,
-      "ratingCount": 70,
-      "hypes": 61,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 61.5,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4mu.jpg",
-      "storeUrls": {
-        "nintendo": "https://www.nintendo.com/us/store/products/call-of-duty-switch-2/",
-        "xbox": "https://www.xbox.com/en-US/games/store/call-of-duty-modern-warfare-4/9NCPSQQD1Z66/0017",
-        "playstation": "https://store.playstation.com/en-us/concept/10001130"
       }
     },
     {
@@ -5269,7 +5240,7 @@
       ],
       "releaseDate": "2016-10-28",
       "rating": 86,
-      "ratingCount": 890,
+      "ratingCount": 891,
       "hypes": 19,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -5458,6 +5429,35 @@
       }
     },
     {
+      "id": "igdb-403310",
+      "title": "Call of Duty: Modern Warfare 4",
+      "titleJa": "Call of Duty: Modern Warfare 4",
+      "summary": "Call of Duty: Modern Warfare 4 is a first-person shooter and the follow-up to Modern Warfare III (2023), continuing the rebooted Modern Warfare storyline. The campaign is set during a North Korean invasion of South Korea and features dual perspectives: a young South Korean soldier named Private Park facing his first combat deployment, and Captain Price operating outside official channels on a personal mission. The game also includes multiplayer with 6v6 core maps, large-scale vehicle combat maps, and a dynamic map system called Kill Block that reshapes layouts between rounds. A DMZ extraction mode is also featured. The game is released exclusively on current-generation platforms and PC.",
+      "summaryJa": "Call of Duty: Modern Warfare 4 is a first-person shooter and the follow-up to Modern Warfare III (2023), continuing the rebooted Modern Warfare storyline. The campaign is set during a North Korean invasion of South Korea and features dual perspectives: a young South Korean soldier named Private Park facing his first combat deployment, and Captain Price operating outside official channels on a personal mission. The game also includes multiplayer with 6v6 core maps, large-scale vehicle combat maps, and a dynamic map system called Kill Block that reshapes layouts between rounds. A DMZ extraction mode is also featured. The game is released exclusively on current-generation platforms and PC.",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "Xbox",
+        "Nintendo Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2026-10-23",
+      "rating": 81.9,
+      "ratingCount": 71,
+      "hypes": 61,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 61,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4mu.jpg",
+      "storeUrls": {
+        "nintendo": "https://www.nintendo.com/us/store/products/call-of-duty-switch-2/",
+        "xbox": "https://www.xbox.com/en-US/games/store/call-of-duty-modern-warfare-4/9NCPSQQD1Z66/0017",
+        "playstation": "https://store.playstation.com/en-us/concept/10001130"
+      }
+    },
+    {
       "id": "igdb-19562",
       "title": "Resident Evil 7: Biohazard",
       "titleJa": "Resident Evil 7: Biohazard",
@@ -5619,7 +5619,7 @@
       ],
       "releaseDate": "2016-02-09",
       "rating": 79,
-      "ratingCount": 1229,
+      "ratingCount": 1231,
       "hypes": 27,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -5652,7 +5652,7 @@
       ],
       "releaseDate": "2016-10-20",
       "rating": 83.7,
-      "ratingCount": 660,
+      "ratingCount": 661,
       "hypes": 20,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -5792,7 +5792,7 @@
       ],
       "releaseDate": "2018-03-23",
       "rating": 76.3,
-      "ratingCount": 697,
+      "ratingCount": 699,
       "hypes": 31,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -5847,7 +5847,7 @@
       ],
       "releaseDate": "2021-11-09",
       "rating": 89.3,
-      "ratingCount": 378,
+      "ratingCount": 379,
       "hypes": 16,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -5963,7 +5963,7 @@
       ],
       "releaseDate": "2019-10-15",
       "rating": 90.9,
-      "ratingCount": 1249,
+      "ratingCount": 1250,
       "hypes": 12,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -6084,7 +6084,7 @@
       ],
       "releaseDate": "2017-08-07",
       "rating": 84.1,
-      "ratingCount": 1125,
+      "ratingCount": 1126,
       "hypes": 18,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -6291,7 +6291,7 @@
       ],
       "releaseDate": "2020-06-02",
       "rating": 75,
-      "ratingCount": 528,
+      "ratingCount": 529,
       "hypes": 30,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -6351,7 +6351,7 @@
       ],
       "releaseDate": "2015-12-01",
       "rating": 76.5,
-      "ratingCount": 589,
+      "ratingCount": 590,
       "hypes": 27,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -6378,8 +6378,8 @@
         "Switch"
       ],
       "releaseDate": "2022-10-18",
-      "rating": 84.5,
-      "ratingCount": 305,
+      "rating": 84.6,
+      "ratingCount": 306,
       "hypes": 21,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -6407,7 +6407,7 @@
         "PS5"
       ],
       "releaseDate": "2026-04-29",
-      "rating": 56,
+      "rating": 55.9,
       "ratingCount": 90,
       "hypes": 163,
       "currentPlayers": null,
@@ -6416,34 +6416,6 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1cs.jpg",
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/10012874"
-      }
-    },
-    {
-      "id": "igdb-343335",
-      "title": "Silver Palace",
-      "titleJa": "はくぎんのしろ",
-      "summary": "Silver Palace is an open-world detective action-adventure RPG set in the sprawling Victorian-style metropolis of Silvernia, built upon the revolutionary element known as Silverium, which has fueled its industrial and social transformation. Players assume the role of a detective tasked with unraveling complex criminal conspiracies and uncovering hidden truths scattered throughout the city. The game seamlessly blends open-world exploration with dynamic real-time combat, featuring character switching, skill combos, and QTE-style finishers. Traversal options include horseback riding, aerial wire-grappling, and free-running across richly detailed environments. Silver Palace is built on Unreal Engine 5, delivering high-fidelity anime-inspired visuals and cinematic battle sequences. The title adopts a free-to-play model enhanced by gacha mechanics for character and gear progression.",
-      "summaryJa": "Silver Palace is an upcoming open‑world detective action‑adventure RPG developed by Silver Studio and published by Elementa worldwide. It is set in the sprawling Victorian‑style metropolis of Sylvanea, built upon the revolutionary element known as Silver Liquid that has fueled its industrial and social transformation. Players assume the role of a detective tasked with unraveling complex criminal conspiracies and uncovering hidden truths scattered throughout the city. The game seamlessly blends open‑world exploration with dynamic real‑time combat, featuring character switching, skill combos, and QTE‑style finishers. Traversal options include horseback riding, aerial wire‑grappling, and free‑running across richly detailed environments. Silver Palace is built on Unreal Engine 5, delivering high‑fidelity anime‑inspired visuals and cinematic battle sequences. It will be available on PC, major consoles, iOS, and Android devices with pre‑registration now open for global audiences. The title adopts a free‑to‑play model enhanced by gacha mechanics for character and gear progression. An 11‑minute gameplay showcase has been released, offering a deep dive into the game’s mechanics and world‑building. No firm release date has been announced, but further details and developer updates will be shared via the official website and social channels.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "Android",
-        "PC",
-        "iOS",
-        "PS5"
-      ],
-      "releaseDate": "2026-12-14",
-      "rating": 74.8,
-      "ratingCount": 11,
-      "hypes": 152,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 59.4,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxey.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10015692"
       }
     },
     {
@@ -6751,7 +6723,7 @@
       ],
       "releaseDate": "2018-11-20",
       "rating": 74.1,
-      "ratingCount": 445,
+      "ratingCount": 446,
       "hypes": 31,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -6803,7 +6775,7 @@
       ],
       "releaseDate": "2023-10-20",
       "rating": 83.4,
-      "ratingCount": 413,
+      "ratingCount": 414,
       "hypes": 18,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -6983,7 +6955,7 @@
       ],
       "releaseDate": "2019-10-25",
       "rating": 79.8,
-      "ratingCount": 495,
+      "ratingCount": 496,
       "hypes": 20,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -7013,7 +6985,7 @@
       ],
       "releaseDate": "2023-09-18",
       "rating": 84.9,
-      "ratingCount": 363,
+      "ratingCount": 364,
       "hypes": 17,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -7046,7 +7018,7 @@
       ],
       "releaseDate": "2016-06-29",
       "rating": 89.1,
-      "ratingCount": 1704,
+      "ratingCount": 1705,
       "hypes": 11,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -7528,6 +7500,34 @@
         "playstation": "https://store.playstation.com/en-us/concept/233993",
         "nintendo": "https://www.nintendo.com/us/store/products/frostpunk-switch/",
         "xbox": "https://www.xbox.com/en-us/games/store/frostpunk/9NS0KH25D76X"
+      }
+    },
+    {
+      "id": "igdb-343335",
+      "title": "Silver Palace",
+      "titleJa": "はくぎんのしろ",
+      "summary": "Silver Palace is an open-world detective action-adventure RPG set in the sprawling Victorian-style metropolis of Silvernia, built upon the revolutionary element known as Silverium, which has fueled its industrial and social transformation. Players assume the role of a detective tasked with unraveling complex criminal conspiracies and uncovering hidden truths scattered throughout the city. The game seamlessly blends open-world exploration with dynamic real-time combat, featuring character switching, skill combos, and QTE-style finishers. Traversal options include horseback riding, aerial wire-grappling, and free-running across richly detailed environments. Silver Palace is built on Unreal Engine 5, delivering high-fidelity anime-inspired visuals and cinematic battle sequences. The title adopts a free-to-play model enhanced by gacha mechanics for character and gear progression.",
+      "summaryJa": "Silver Palace is an upcoming open‑world detective action‑adventure RPG developed by Silver Studio and published by Elementa worldwide. It is set in the sprawling Victorian‑style metropolis of Sylvanea, built upon the revolutionary element known as Silver Liquid that has fueled its industrial and social transformation. Players assume the role of a detective tasked with unraveling complex criminal conspiracies and uncovering hidden truths scattered throughout the city. The game seamlessly blends open‑world exploration with dynamic real‑time combat, featuring character switching, skill combos, and QTE‑style finishers. Traversal options include horseback riding, aerial wire‑grappling, and free‑running across richly detailed environments. Silver Palace is built on Unreal Engine 5, delivering high‑fidelity anime‑inspired visuals and cinematic battle sequences. It will be available on PC, major consoles, iOS, and Android devices with pre‑registration now open for global audiences. The title adopts a free‑to‑play model enhanced by gacha mechanics for character and gear progression. An 11‑minute gameplay showcase has been released, offering a deep dive into the game’s mechanics and world‑building. No firm release date has been announced, but further details and developer updates will be shared via the official website and social channels.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "Android",
+        "PC",
+        "iOS",
+        "PS5"
+      ],
+      "releaseDate": "2026-12-14",
+      "rating": 68.8,
+      "ratingCount": 13,
+      "hypes": 152,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 58.1,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxey.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10015692"
       }
     },
     {
@@ -8329,11 +8329,11 @@
       ],
       "releaseDate": "2020-08-17",
       "rating": 88.4,
-      "ratingCount": 126,
+      "ratingCount": 127,
       "hypes": 19,
       "currentPlayers": null,
       "steamReviewLabel": null,
-      "trendScore": 57,
+      "trendScore": 57.1,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2dqk.jpg",
       "storeUrls": {}
     },
@@ -8457,7 +8457,7 @@
       ],
       "releaseDate": "2020-08-14",
       "rating": 85.7,
-      "ratingCount": 319,
+      "ratingCount": 320,
       "hypes": 13,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -8680,6 +8680,36 @@
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/231840",
         "xbox": "https://www.xbox.com/en-us/games/store/hitman-2/BPQKC5TH07XF"
+      }
+    },
+    {
+      "id": "igdb-404044",
+      "title": "Rayman Legends Retold",
+      "titleJa": "Rayman Legends Retold",
+      "summary": "Embark on a bold reimagining of the beloved platformer, with new visuals and a retold story. Play solo or up to 4‑player couch co‑op, explore a mysterious new realm, jam through new musical stages, and more!",
+      "summaryJa": "Embark on a bold reimagining of the beloved platformer, with new visuals and a retold story. Play solo or up to 4‑player couch co‑op, explore a mysterious new realm, jam through new musical stages, and more!",
+      "genres": [
+        "Platform",
+        "Adventure"
+      ],
+      "platforms": [
+        "Xbox",
+        "Nintendo Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2026-12-03",
+      "rating": 88.9,
+      "ratingCount": 9,
+      "hypes": 66,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 56.5,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5tb.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/rayman-legends-retold-deluxe-edition/9NMP2PLJN7N9/0017/9XHBZGL0QPLF",
+        "playstation": "https://store.playstation.com/en-us/concept/10017364/",
+        "nintendo": "https://www.nintendo.com/us/store/products/rayman-legends-retold-switch-2/"
       }
     },
     {
@@ -9099,7 +9129,7 @@
       "currentPlayers": null,
       "steamReviewLabel": null,
       "trendScore": 56.1,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codg98.jpg",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe34r.jpg",
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/10009205"
       }
@@ -9196,6 +9226,34 @@
       }
     },
     {
+      "id": "igdb-137206",
+      "title": "Manor Lords",
+      "titleJa": "庄园领主",
+      "summary": "Manor Lords is a strategy game that allows you to experience the life of a medieval lord. Grow your starting village into a bustling city, manage resources and production chains, and expand your lands through conquest.\n\nInspired by the art and architecture of late 14th century Franconia, Manor Lords prioritizes historical accuracy wherever possible, using it to inform gameplay mechanics and visuals alike. Common medieval tropes are avoided in favor of historical accuracy, in order to make the world feel more authentic, colorful, and believable.",
+      "summaryJa": "Manor Lords is a strategy game that allows you to experience the life of a medieval lord. Grow your starting village into a bustling city, manage resources and production chains, and expand your lands through conquest.\n\nInspired by the art and architecture of late 14th century Franconia, Manor Lords prioritizes historical accuracy wherever possible, using it to inform gameplay mechanics and visuals alike. Common medieval tropes are avoided in favor of historical accuracy, in order to make the world feel more authentic, colorful, and believable.",
+      "genres": [
+        "Real Time Strategy (RTS)",
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
+      "releaseDate": "2024-04-26",
+      "rating": 85.2,
+      "ratingCount": 36,
+      "hypes": 36,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 55.9,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8550.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/manor-lords/9p5f966564fs"
+      }
+    },
+    {
       "id": "igdb-8263",
       "title": "Assassin's Creed Syndicate",
       "titleJa": "Assassin's Creed Syndicate",
@@ -9277,7 +9335,7 @@
       ],
       "releaseDate": "2023-08-10",
       "rating": 76.5,
-      "ratingCount": 446,
+      "ratingCount": 447,
       "hypes": 17,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -9316,37 +9374,6 @@
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/230955",
         "xbox": "https://www.xbox.com/en-us/games/store/the-elder-scrolls-v-skyrim-special-edition/BQ1W1T1FC14W"
-      }
-    },
-    {
-      "id": "igdb-14758",
-      "title": "Ace Combat 7: Skies Unknown",
-      "titleJa": "Ace Combat 7: Skies Unknown",
-      "summary": "Leveraging the trueSKY technology and developed utilizing Unreal Engine 4, Ace Combat 7 will astound players with beautifully rendered skies and highly detailed cityscapes but also set the stage for the most engaging aerial battles in the franchise’s storied 20 year history accompanied with an immersive soundtrack. Ace Combat 7 will take the elements that the series is known for to a whole new level! Aces who have proven their combat prowess in Ace Combat 7’s campaign mode can take their dogfighting skills further with furious online multiplayer battles.\n\nPlayStation4 players will also be able to get immersed in ACE COMBAT 7’s realism through exclusive features developed specifically for PlayStationVR.",
-      "summaryJa": "Leveraging the trueSKY technology and developed utilizing Unreal Engine 4, Ace Combat 7 will astound players with beautifully rendered skies and highly detailed cityscapes but also set the stage for the most engaging aerial battles in the franchise’s storied 20 year history accompanied with an immersive soundtrack. Ace Combat 7 will take the elements that the series is known for to a whole new level! Aces who have proven their combat prowess in Ace Combat 7’s campaign mode can take their dogfighting skills further with furious online multiplayer battles.\n\nPlayStation4 players will also be able to get immersed in ACE COMBAT 7’s realism through exclusive features developed specifically for PlayStationVR.",
-      "genres": [
-        "Shooter",
-        "Simulator",
-        "Arcade"
-      ],
-      "platforms": [
-        "PS4",
-        "PlayStation VR",
-        "PC",
-        "Xbox",
-        "Switch"
-      ],
-      "releaseDate": "2019-01-18",
-      "rating": 81.8,
-      "ratingCount": 120,
-      "hypes": 23,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 55.7,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ilk.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/ace-combat-7-skies-unknown/BRVM8RNWLXH1",
-        "playstation": "https://store.playstation.com/en-us/concept/221661"
       }
     },
     {
@@ -9579,6 +9606,37 @@
       }
     },
     {
+      "id": "igdb-14758",
+      "title": "Ace Combat 7: Skies Unknown",
+      "titleJa": "Ace Combat 7: Skies Unknown",
+      "summary": "Leveraging the trueSKY technology and developed utilizing Unreal Engine 4, Ace Combat 7 will astound players with beautifully rendered skies and highly detailed cityscapes but also set the stage for the most engaging aerial battles in the franchise’s storied 20 year history accompanied with an immersive soundtrack. Ace Combat 7 will take the elements that the series is known for to a whole new level! Aces who have proven their combat prowess in Ace Combat 7’s campaign mode can take their dogfighting skills further with furious online multiplayer battles.\n\nPlayStation4 players will also be able to get immersed in ACE COMBAT 7’s realism through exclusive features developed specifically for PlayStationVR.",
+      "summaryJa": "Leveraging the trueSKY technology and developed utilizing Unreal Engine 4, Ace Combat 7 will astound players with beautifully rendered skies and highly detailed cityscapes but also set the stage for the most engaging aerial battles in the franchise’s storied 20 year history accompanied with an immersive soundtrack. Ace Combat 7 will take the elements that the series is known for to a whole new level! Aces who have proven their combat prowess in Ace Combat 7’s campaign mode can take their dogfighting skills further with furious online multiplayer battles.\n\nPlayStation4 players will also be able to get immersed in ACE COMBAT 7’s realism through exclusive features developed specifically for PlayStationVR.",
+      "genres": [
+        "Shooter",
+        "Simulator",
+        "Arcade"
+      ],
+      "platforms": [
+        "PS4",
+        "PlayStation VR",
+        "PC",
+        "Xbox",
+        "Switch"
+      ],
+      "releaseDate": "2019-01-18",
+      "rating": 81,
+      "ratingCount": 121,
+      "hypes": 23,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 55.4,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ilk.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/ace-combat-7-skies-unknown/BRVM8RNWLXH1",
+        "playstation": "https://store.playstation.com/en-us/concept/221661"
+      }
+    },
+    {
       "id": "igdb-8042",
       "title": "Mewgenics",
       "titleJa": "Mewgenics",
@@ -9731,6 +9789,39 @@
       }
     },
     {
+      "id": "igdb-325608",
+      "title": "Sonic Racing: CrossWorlds",
+      "titleJa": "索尼克賽車 交叉世界",
+      "summary": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
+      "summaryJa": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
+      "genres": [
+        "Racing",
+        "Sport",
+        "Adventure"
+      ],
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "Nintendo Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "releaseDate": "2025-09-25",
+      "rating": 79.5,
+      "ratingCount": 43,
+      "hypes": 39,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 55.1,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9e16.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10005570",
+        "xbox": "https://www.xbox.com/en-us/games/store/sonic-racing-crossworlds/9njzsfp2znvk",
+        "nintendo": "https://www.nintendo.com/us/store/products/sonic-racing-crossworlds-switch/?srsltid=AfmBOopaYCoq0N5AGCQNFPpuxASwBRumXQRmnWWP24o5VnpF0duBRKso"
+      }
+    },
+    {
       "id": "igdb-6739",
       "title": "Black Mesa",
       "titleJa": "Black Mesa",
@@ -9868,39 +9959,6 @@
       }
     },
     {
-      "id": "igdb-325608",
-      "title": "Sonic Racing: CrossWorlds",
-      "titleJa": "索尼克賽車 交叉世界",
-      "summary": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
-      "summaryJa": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
-      "genres": [
-        "Racing",
-        "Sport",
-        "Adventure"
-      ],
-      "platforms": [
-        "Xbox",
-        "PS4",
-        "Nintendo Switch 2",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "releaseDate": "2025-09-25",
-      "rating": 79.5,
-      "ratingCount": 42,
-      "hypes": 39,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 55,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9e16.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10005570",
-        "xbox": "https://www.xbox.com/en-us/games/store/sonic-racing-crossworlds/9njzsfp2znvk",
-        "nintendo": "https://www.nintendo.com/us/store/products/sonic-racing-crossworlds-switch/?srsltid=AfmBOopaYCoq0N5AGCQNFPpuxASwBRumXQRmnWWP24o5VnpF0duBRKso"
-      }
-    },
-    {
       "id": "igdb-107218",
       "title": "Desperados III",
       "titleJa": "Desperados III",
@@ -9987,6 +10045,31 @@
       }
     },
     {
+      "id": "igdb-284721",
+      "title": "Until Dawn",
+      "titleJa": "Until Dawn",
+      "summary": "A remake of Until Dawn, an interactive drama survival horror video game originally released in 2015.\n\nThe remake features overhauled visuals, new camera controls, prologue rework, new collectables, new areas and interactions, and a new \"Stay Calm\" mechanic.",
+      "summaryJa": "A remake of Until Dawn, an interactive drama survival horror video game originally released in 2015.\n\nThe remake features overhauled visuals, new camera controls, prologue rework, new collectables, new areas and interactions, and a new \"Stay Calm\" mechanic.",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2024-10-04",
+      "rating": 79.4,
+      "ratingCount": 76,
+      "hypes": 29,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 54.9,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qxt.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10007897"
+      }
+    },
+    {
       "id": "igdb-11233",
       "title": "What Remains of Edith Finch",
       "titleJa": "What Remains of Edith Finch",
@@ -10007,7 +10090,7 @@
       ],
       "releaseDate": "2017-04-24",
       "rating": 85.3,
-      "ratingCount": 1027,
+      "ratingCount": 1028,
       "hypes": 8,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -10042,31 +10125,6 @@
       "trendScore": 54.8,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2569.jpg",
       "storeUrls": {}
-    },
-    {
-      "id": "igdb-284721",
-      "title": "Until Dawn",
-      "titleJa": "Until Dawn",
-      "summary": "A remake of Until Dawn, an interactive drama survival horror video game originally released in 2015.\n\nThe remake features overhauled visuals, new camera controls, prologue rework, new collectables, new areas and interactions, and a new \"Stay Calm\" mechanic.",
-      "summaryJa": "A remake of Until Dawn, an interactive drama survival horror video game originally released in 2015.\n\nThe remake features overhauled visuals, new camera controls, prologue rework, new collectables, new areas and interactions, and a new \"Stay Calm\" mechanic.",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2024-10-04",
-      "rating": 79.4,
-      "ratingCount": 75,
-      "hypes": 29,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 54.8,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qxt.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10007897"
-      }
     },
     {
       "id": "igdb-7352",
@@ -10341,36 +10399,6 @@
         "xbox": "https://www.xbox.com/en-us/games/store/resident-evil-3-for-xbox/BW3T6SNS15BH",
         "playstation": "https://store.playstation.com/en-us/concept/233069",
         "nintendo": "https://www.nintendo.com/us/store/products/resident-evil-3-switch-2/"
-      }
-    },
-    {
-      "id": "igdb-404044",
-      "title": "Rayman Legends Retold",
-      "titleJa": "Rayman Legends Retold",
-      "summary": "Embark on a bold reimagining of the beloved platformer, with new visuals and a retold story. Play solo or up to 4‑player couch co‑op, explore a mysterious new realm, jam through new musical stages, and more!",
-      "summaryJa": "Embark on a bold reimagining of the beloved platformer, with new visuals and a retold story. Play solo or up to 4‑player couch co‑op, explore a mysterious new realm, jam through new musical stages, and more!",
-      "genres": [
-        "Platform",
-        "Adventure"
-      ],
-      "platforms": [
-        "Xbox",
-        "Nintendo Switch 2",
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2026-12-03",
-      "rating": 91.3,
-      "ratingCount": 4,
-      "hypes": 66,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 54.4,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5tb.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/rayman-legends-retold-deluxe-edition/9NMP2PLJN7N9/0017/9XHBZGL0QPLF",
-        "playstation": "https://store.playstation.com/en-us/concept/10017364/",
-        "nintendo": "https://www.nintendo.com/us/store/products/rayman-legends-retold-switch-2/"
       }
     },
     {
@@ -10684,7 +10712,7 @@
       ],
       "releaseDate": "2016-12-20",
       "rating": 72.4,
-      "ratingCount": 366,
+      "ratingCount": 367,
       "hypes": 19,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -11149,6 +11177,34 @@
       }
     },
     {
+      "id": "igdb-252837",
+      "title": "Still Wakes the Deep",
+      "titleJa": "Still Wakes the Deep",
+      "summary": "1975. Disaster strikes the Beira D oil rig off the coast of Scotland. Navigate the collapsing rig to save your crew from an otherworldly horror on the edge of all logic and reality.",
+      "summaryJa": "1975. Disaster strikes the Beira D oil rig off the coast of Scotland. Navigate the collapsing rig to save your crew from an otherworldly horror on the edge of all logic and reality.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2024-06-18",
+      "rating": 77.3,
+      "ratingCount": 122,
+      "hypes": 22,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 53.7,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8dbd.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10005163",
+        "xbox": "https://www.xbox.com/en-us/games/store/still-wakes-the-deep/9N88DFRX8WCJ"
+      }
+    },
+    {
       "id": "igdb-5319",
       "title": "Project CARS",
       "titleJa": "Project CARS",
@@ -11350,7 +11406,7 @@
       ],
       "releaseDate": "2021-03-25",
       "rating": 89.3,
-      "ratingCount": 1225,
+      "ratingCount": 1226,
       "hypes": 5,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -11386,34 +11442,6 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8d9a.jpg",
       "storeUrls": {
         "nintendo": "https://www.nintendo.com/us/store/products/mario-and-luigi-brothership-switch/"
-      }
-    },
-    {
-      "id": "igdb-252837",
-      "title": "Still Wakes the Deep",
-      "titleJa": "Still Wakes the Deep",
-      "summary": "1975. Disaster strikes the Beira D oil rig off the coast of Scotland. Navigate the collapsing rig to save your crew from an otherworldly horror on the edge of all logic and reality.",
-      "summaryJa": "1975. Disaster strikes the Beira D oil rig off the coast of Scotland. Navigate the collapsing rig to save your crew from an otherworldly horror on the edge of all logic and reality.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "Xbox",
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2024-06-18",
-      "rating": 77.3,
-      "ratingCount": 121,
-      "hypes": 22,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 53.6,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8dbd.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10005163",
-        "xbox": "https://www.xbox.com/en-us/games/store/still-wakes-the-deep/9N88DFRX8WCJ"
       }
     },
     {
@@ -11494,7 +11522,7 @@
       ],
       "releaseDate": "2015-03-26",
       "rating": 80.8,
-      "ratingCount": 332,
+      "ratingCount": 333,
       "hypes": 11,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -11561,31 +11589,32 @@
       }
     },
     {
-      "id": "igdb-137206",
-      "title": "Manor Lords",
-      "titleJa": "庄园领主",
-      "summary": "Manor Lords is a strategy game that allows you to experience the life of a medieval lord. Grow your starting village into a bustling city, manage resources and production chains, and expand your lands through conquest.\n\nInspired by the art and architecture of late 14th century Franconia, Manor Lords prioritizes historical accuracy wherever possible, using it to inform gameplay mechanics and visuals alike. Common medieval tropes are avoided in favor of historical accuracy, in order to make the world feel more authentic, colorful, and believable.",
-      "summaryJa": "Manor Lords is a strategy game that allows you to experience the life of a medieval lord. Grow your starting village into a bustling city, manage resources and production chains, and expand your lands through conquest.\n\nInspired by the art and architecture of late 14th century Franconia, Manor Lords prioritizes historical accuracy wherever possible, using it to inform gameplay mechanics and visuals alike. Common medieval tropes are avoided in favor of historical accuracy, in order to make the world feel more authentic, colorful, and believable.",
+      "id": "igdb-90558",
+      "title": "Satisfactory",
+      "titleJa": "Satisfactory",
+      "summary": "Satisfactory is a first-person factory simulation game set on an alien planet. Players take the role of a Pioneer, an employee of the megacorporation FICSIT Inc., tasked with harvesting natural resources and constructing increasingly complex automated production lines. The goal is to manufacture components for \"Project Assembly,\" delivered via a space elevator to an orbital platform. The game features a hand-crafted open world spanning approximately 30 square kilometers across multiple biomes, a tiered technology progression system, cooperative multiplayer, and extensive logistics management through conveyor belts, pipelines, and vehicles.",
+      "summaryJa": "Satisfactory is a first-person factory simulation game set on an alien planet. Players take the role of a Pioneer, an employee of the megacorporation FICSIT Inc., tasked with harvesting natural resources and constructing increasingly complex automated production lines. The goal is to manufacture components for \"Project Assembly,\" delivered via a space elevator to an orbital platform. The game features a hand-crafted open world spanning approximately 30 square kilometers across multiple biomes, a tiered technology progression system, cooperative multiplayer, and extensive logistics management through conveyor belts, pipelines, and vehicles.",
       "genres": [
-        "Real Time Strategy (RTS)",
         "Simulator",
         "Strategy",
-        "Indie"
+        "Adventure"
       ],
       "platforms": [
+        "Xbox",
         "PC",
-        "Xbox"
+        "PS5"
       ],
-      "releaseDate": "2024-04-26",
-      "rating": 78.3,
-      "ratingCount": 35,
-      "hypes": 36,
+      "releaseDate": "2024-09-10",
+      "rating": 84,
+      "ratingCount": 217,
+      "hypes": 11,
       "currentPlayers": null,
       "steamReviewLabel": null,
-      "trendScore": 53.4,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8550.jpg",
+      "trendScore": 53.5,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8tfy.jpg",
       "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/manor-lords/9p5f966564fs"
+        "xbox": "https://www.xbox.com/en-us/games/store/satisfactory/9npr2cg6s95q",
+        "playstation": "https://store.playstation.com/en-us/concept/10008447"
       }
     },
     {
@@ -11663,35 +11692,6 @@
       "trendScore": 53.4,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co41h4.jpg",
       "storeUrls": {}
-    },
-    {
-      "id": "igdb-90558",
-      "title": "Satisfactory",
-      "titleJa": "Satisfactory",
-      "summary": "Satisfactory is a first-person factory simulation game set on an alien planet. Players take the role of a Pioneer, an employee of the megacorporation FICSIT Inc., tasked with harvesting natural resources and constructing increasingly complex automated production lines. The goal is to manufacture components for \"Project Assembly,\" delivered via a space elevator to an orbital platform. The game features a hand-crafted open world spanning approximately 30 square kilometers across multiple biomes, a tiered technology progression system, cooperative multiplayer, and extensive logistics management through conveyor belts, pipelines, and vehicles.",
-      "summaryJa": "Satisfactory is a first-person factory simulation game set on an alien planet. Players take the role of a Pioneer, an employee of the megacorporation FICSIT Inc., tasked with harvesting natural resources and constructing increasingly complex automated production lines. The goal is to manufacture components for \"Project Assembly,\" delivered via a space elevator to an orbital platform. The game features a hand-crafted open world spanning approximately 30 square kilometers across multiple biomes, a tiered technology progression system, cooperative multiplayer, and extensive logistics management through conveyor belts, pipelines, and vehicles.",
-      "genres": [
-        "Simulator",
-        "Strategy",
-        "Adventure"
-      ],
-      "platforms": [
-        "Xbox",
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2024-09-10",
-      "rating": 84,
-      "ratingCount": 216,
-      "hypes": 11,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 53.4,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8tfy.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/satisfactory/9npr2cg6s95q",
-        "playstation": "https://store.playstation.com/en-us/concept/10008447"
-      }
     },
     {
       "id": "igdb-26765",
@@ -12198,7 +12198,7 @@
       ],
       "releaseDate": "2020-05-26",
       "rating": 70.9,
-      "ratingCount": 173,
+      "ratingCount": 174,
       "hypes": 24,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -12460,8 +12460,8 @@
         "Switch"
       ],
       "releaseDate": "2022-09-27",
-      "rating": 76,
-      "ratingCount": 133,
+      "rating": 75.9,
+      "ratingCount": 134,
       "hypes": 20,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -12549,7 +12549,7 @@
       ],
       "releaseDate": "2013-12-17",
       "rating": 80.4,
-      "ratingCount": 863,
+      "ratingCount": 864,
       "hypes": 8,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -13427,8 +13427,8 @@
         "Switch"
       ],
       "releaseDate": "2019-02-06",
-      "rating": 77,
-      "ratingCount": 134,
+      "rating": 76.8,
+      "ratingCount": 135,
       "hypes": 17,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -13491,7 +13491,7 @@
       ],
       "releaseDate": "2020-09-25",
       "rating": 77,
-      "ratingCount": 511,
+      "ratingCount": 512,
       "hypes": 9,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -13611,7 +13611,7 @@
       ],
       "releaseDate": "2019-01-23",
       "rating": 88.4,
-      "ratingCount": 560,
+      "ratingCount": 561,
       "hypes": 4,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -13720,6 +13720,33 @@
       }
     },
     {
+      "id": "igdb-361880",
+      "title": "Zero Parades: For Dead Spies",
+      "titleJa": "Zero Parades: For Dead Spies",
+      "summary": "From ZA/UM comes ZERO PARADES: For Dead Spies – a story-rich espionage RPG. You're a brilliant but tormented operant on a desperate assignment. Pick up the pieces of your broken network, untangle a bloody web of intrigue at the End of History, and prove yourself on the big stage or blow it all up – again.",
+      "summaryJa": "From ZA/UM comes ZERO PARADES: For Dead Spies – a story-rich espionage RPG. You're a brilliant but tormented operant on a desperate assignment. Pick up the pieces of your broken network, untangle a bloody web of intrigue at the End of History, and prove yourself on the big stage or blow it all up – again.",
+      "genres": [
+        "Point-and-click",
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "releaseDate": "2026-05-21",
+      "rating": 78.1,
+      "ratingCount": 14,
+      "hypes": 43,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 51.7,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobpcd.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10016673"
+      }
+    },
+    {
       "id": "igdb-366893",
       "title": "Pokémon Pokopia",
       "titleJa": "Pokémon Pokopia",
@@ -13762,7 +13789,7 @@
       ],
       "releaseDate": "2017-09-22",
       "rating": 88.1,
-      "ratingCount": 557,
+      "ratingCount": 558,
       "hypes": 4,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -13867,7 +13894,7 @@
       ],
       "releaseDate": "2016-07-06",
       "rating": 64.6,
-      "ratingCount": 515,
+      "ratingCount": 516,
       "hypes": 19,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -13921,7 +13948,7 @@
       ],
       "releaseDate": "2017-03-30",
       "rating": 81.4,
-      "ratingCount": 145,
+      "ratingCount": 146,
       "hypes": 12,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -13993,33 +14020,6 @@
         "xbox": "https://www.xbox.com/en-us/games/store/hades/9P8DL6W0JBB8",
         "nintendo": "https://www.nintendo.com/games/detail/hades-switch/",
         "playstation": "https://store.playstation.com/en-us/concept/10002648"
-      }
-    },
-    {
-      "id": "igdb-361880",
-      "title": "Zero Parades: For Dead Spies",
-      "titleJa": "Zero Parades: For Dead Spies",
-      "summary": "From ZA/UM comes ZERO PARADES: For Dead Spies – a story-rich espionage RPG. You're a brilliant but tormented operant on a desperate assignment. Pick up the pieces of your broken network, untangle a bloody web of intrigue at the End of History, and prove yourself on the big stage or blow it all up – again.",
-      "summaryJa": "From ZA/UM comes ZERO PARADES: For Dead Spies – a story-rich espionage RPG. You're a brilliant but tormented operant on a desperate assignment. Pick up the pieces of your broken network, untangle a bloody web of intrigue at the End of History, and prove yourself on the big stage or blow it all up – again.",
-      "genres": [
-        "Point-and-click",
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "releaseDate": "2026-05-21",
-      "rating": 78.1,
-      "ratingCount": 13,
-      "hypes": 43,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 51.5,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobpcd.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10016673"
       }
     },
     {
@@ -15323,40 +15323,6 @@
       }
     },
     {
-      "id": "igdb-90055",
-      "title": "Carrion",
-      "titleJa": "红怪",
-      "summary": "Carrion is a reverse horror game in which you assume the role of an amorphous alien being. Use your unique otherworldly abilities to your advantage and hunt down your prey!",
-      "summaryJa": "Carrion is a reverse horror game in which you assume the role of an amorphous alien being. Use your unique otherworldly abilities to your advantage and hunt down your prey!",
-      "genres": [
-        "Platform",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "PS4",
-        "PC",
-        "Android",
-        "iOS",
-        "PS5",
-        "Xbox",
-        "Switch"
-      ],
-      "releaseDate": "2020-07-23",
-      "rating": 75.2,
-      "ratingCount": 207,
-      "hypes": 12,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 50.3,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2eau.jpg",
-      "storeUrls": {
-        "nintendo": "https://www.nintendo.com/games/detail/carrion-switch/",
-        "xbox": "https://www.xbox.com/en-us/games/store/carrion/9NPKKNBJ258V",
-        "playstation": "https://store.playstation.com/en-us/concept/10002805"
-      }
-    },
-    {
       "id": "igdb-152071",
       "title": "Planet of Lana",
       "titleJa": "Planet of Lana",
@@ -15629,6 +15595,40 @@
         "xbox": "https://www.xbox.com/en-us/games/store/my-friend-pedro/9P16M6LF0QFH",
         "playstation": "https://store.playstation.com/en-us/concept/235155",
         "nintendo": "https://www.nintendo.com/games/detail/my-friend-pedro-switch/"
+      }
+    },
+    {
+      "id": "igdb-90055",
+      "title": "Carrion",
+      "titleJa": "红怪",
+      "summary": "Carrion is a reverse horror game in which you assume the role of an amorphous alien being. Use your unique otherworldly abilities to your advantage and hunt down your prey!",
+      "summaryJa": "Carrion is a reverse horror game in which you assume the role of an amorphous alien being. Use your unique otherworldly abilities to your advantage and hunt down your prey!",
+      "genres": [
+        "Platform",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "PS4",
+        "PC",
+        "Android",
+        "iOS",
+        "PS5",
+        "Xbox",
+        "Switch"
+      ],
+      "releaseDate": "2020-07-23",
+      "rating": 75.1,
+      "ratingCount": 208,
+      "hypes": 12,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 50.2,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2eau.jpg",
+      "storeUrls": {
+        "nintendo": "https://www.nintendo.com/games/detail/carrion-switch/",
+        "xbox": "https://www.xbox.com/en-us/games/store/carrion/9NPKKNBJ258V",
+        "playstation": "https://store.playstation.com/en-us/concept/10002805"
       }
     },
     {
@@ -16045,7 +16045,7 @@
       ],
       "releaseDate": "2013-10-08",
       "rating": 69.6,
-      "ratingCount": 799,
+      "ratingCount": 800,
       "hypes": 11,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -16373,7 +16373,7 @@
       ],
       "releaseDate": "2020-08-11",
       "rating": 85.5,
-      "ratingCount": 282,
+      "ratingCount": 283,
       "hypes": 5,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -17099,40 +17099,6 @@
       "storeUrls": {}
     },
     {
-      "id": "igdb-103341",
-      "title": "Overcooked! 2",
-      "titleJa": "Overcooked® 2 - オーバークック２",
-      "summary": "Overcooked 2 is a cooperative cooking simulation game for up to four players. Teams work together to prepare and serve food orders in increasingly chaotic kitchen environments, coordinating tasks like chopping, cooking, plating, and dishwashing under time pressure. Levels feature dynamic obstacles such as moving floors, portals, fires, and shifting layouts that complicate coordination. The sequel to Overcooked introduces a throwing mechanic for tossing ingredients across the kitchen and adds online multiplayer alongside local co-op.",
-      "summaryJa": "Overcooked 2 is a cooperative cooking simulation game for up to four players. Teams work together to prepare and serve food orders in increasingly chaotic kitchen environments, coordinating tasks like chopping, cooking, plating, and dishwashing under time pressure. Levels feature dynamic obstacles such as moving floors, portals, fires, and shifting layouts that complicate coordination. The sequel to Overcooked introduces a throwing mechanic for tossing ingredients across the kitchen and adds online multiplayer alongside local co-op.",
-      "genres": [
-        "Simulator",
-        "Strategy",
-        "Tactical",
-        "Indie",
-        "Arcade"
-      ],
-      "platforms": [
-        "PS4",
-        "PC",
-        "Nintendo Switch 2",
-        "Xbox",
-        "Switch"
-      ],
-      "releaseDate": "2018-08-07",
-      "rating": 80,
-      "ratingCount": 328,
-      "hypes": 6,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 49.2,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coasbb.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/overcooked!-2/BVJLKDG2TX8H",
-        "playstation": "https://store.playstation.com/en-us/concept/231121",
-        "nintendo": "https://www.nintendo.com/games/detail/overcooked-2-switch/"
-      }
-    },
-    {
       "id": "igdb-19459",
       "title": "FIFA 17",
       "titleJa": "FIFA 17",
@@ -17299,6 +17265,40 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x9d.jpg",
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/207051"
+      }
+    },
+    {
+      "id": "igdb-103341",
+      "title": "Overcooked! 2",
+      "titleJa": "Overcooked® 2 - オーバークック２",
+      "summary": "Overcooked 2 is a cooperative cooking simulation game for up to four players. Teams work together to prepare and serve food orders in increasingly chaotic kitchen environments, coordinating tasks like chopping, cooking, plating, and dishwashing under time pressure. Levels feature dynamic obstacles such as moving floors, portals, fires, and shifting layouts that complicate coordination. The sequel to Overcooked introduces a throwing mechanic for tossing ingredients across the kitchen and adds online multiplayer alongside local co-op.",
+      "summaryJa": "Overcooked 2 is a cooperative cooking simulation game for up to four players. Teams work together to prepare and serve food orders in increasingly chaotic kitchen environments, coordinating tasks like chopping, cooking, plating, and dishwashing under time pressure. Levels feature dynamic obstacles such as moving floors, portals, fires, and shifting layouts that complicate coordination. The sequel to Overcooked introduces a throwing mechanic for tossing ingredients across the kitchen and adds online multiplayer alongside local co-op.",
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Tactical",
+        "Indie",
+        "Arcade"
+      ],
+      "platforms": [
+        "PS4",
+        "PC",
+        "Nintendo Switch 2",
+        "Xbox",
+        "Switch"
+      ],
+      "releaseDate": "2018-08-07",
+      "rating": 79.7,
+      "ratingCount": 329,
+      "hypes": 6,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 49.1,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coasbb.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/overcooked!-2/BVJLKDG2TX8H",
+        "playstation": "https://store.playstation.com/en-us/concept/231121",
+        "nintendo": "https://www.nintendo.com/games/detail/overcooked-2-switch/"
       }
     },
     {
@@ -18699,7 +18699,7 @@
       ],
       "releaseDate": "2014-09-02",
       "rating": 70.1,
-      "ratingCount": 679,
+      "ratingCount": 680,
       "hypes": 8,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -19441,6 +19441,34 @@
       }
     },
     {
+      "id": "igdb-55056",
+      "title": "Age of Empires II: Definitive Edition",
+      "titleJa": "帝国时代 II：决定版",
+      "summary": "Age of Empires II: Definitive Edition celebrates the 20th anniversary of one of the most popular strategy games ever with stunning 4K Ultra HD graphics, a new and fully remastered soundtrack, and brand-new content, “The Last Khans” with 3 new campaigns and 4 new civilizations.",
+      "summaryJa": "Age of Empires II: Definitive Edition celebrates the 20th anniversary of one of the most popular strategy games ever with stunning 4K Ultra HD graphics, a new and fully remastered soundtrack, and brand-new content, “The Last Khans” with 3 new campaigns and 4 new civilizations.",
+      "genres": [
+        "Real Time Strategy (RTS)",
+        "Strategy"
+      ],
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2019-11-14",
+      "rating": 83,
+      "ratingCount": 201,
+      "hypes": 5,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 47.6,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar0y.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10009261",
+        "xbox": "https://www.xbox.com/en-us/games/store/age-of-empires-ii-definitive-edition/9N42SSSX2MTG"
+      }
+    },
+    {
       "id": "igdb-26673",
       "title": "Omori",
       "titleJa": "Omori",
@@ -19617,32 +19645,29 @@
       }
     },
     {
-      "id": "igdb-55056",
-      "title": "Age of Empires II: Definitive Edition",
-      "titleJa": "帝国时代 II：决定版",
-      "summary": "Age of Empires II: Definitive Edition celebrates the 20th anniversary of one of the most popular strategy games ever with stunning 4K Ultra HD graphics, a new and fully remastered soundtrack, and brand-new content, “The Last Khans” with 3 new campaigns and 4 new civilizations.",
-      "summaryJa": "Age of Empires II: Definitive Edition celebrates the 20th anniversary of one of the most popular strategy games ever with stunning 4K Ultra HD graphics, a new and fully remastered soundtrack, and brand-new content, “The Last Khans” with 3 new campaigns and 4 new civilizations.",
+      "id": "igdb-15536",
+      "title": "Escape from Tarkov",
+      "titleJa": "逃离塔尔科夫",
+      "summary": "Escape from Tarkov is a hardcore and realistic online first-person action RPG/Simulator with MMO features and story-driven walkthrough.",
+      "summaryJa": "Escape from Tarkov is a hardcore and realistic online first-person action RPG/Simulator with MMO features and story-driven walkthrough.",
       "genres": [
-        "Real Time Strategy (RTS)",
-        "Strategy"
+        "Shooter",
+        "Role-playing (RPG)",
+        "Simulator",
+        "Tactical"
       ],
       "platforms": [
-        "Xbox",
-        "PC",
-        "PS5"
+        "PC"
       ],
-      "releaseDate": "2019-11-14",
-      "rating": 83,
-      "ratingCount": 200,
-      "hypes": 5,
+      "releaseDate": "2025-11-15",
+      "rating": 51.5,
+      "ratingCount": 306,
+      "hypes": 28,
       "currentPlayers": null,
       "steamReviewLabel": null,
-      "trendScore": 47.5,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar0y.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10009261",
-        "xbox": "https://www.xbox.com/en-us/games/store/age-of-empires-ii-definitive-edition/9N42SSSX2MTG"
-      }
+      "trendScore": 47.4,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe2au.jpg",
+      "storeUrls": {}
     },
     {
       "id": "igdb-360075",
@@ -19998,7 +20023,7 @@
       ],
       "releaseDate": "2015-09-17",
       "rating": 76.1,
-      "ratingCount": 105,
+      "ratingCount": 106,
       "hypes": 10,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -20096,31 +20121,6 @@
         "xbox": "https://www.xbox.com/en-us/games/store/mandragora-whispers-of-the-witch-tree/9PDK46P3PTQM",
         "playstation": "https://store.playstation.com/en-us/concept/10004736"
       }
-    },
-    {
-      "id": "igdb-15536",
-      "title": "Escape from Tarkov",
-      "titleJa": "逃离塔尔科夫",
-      "summary": "Escape from Tarkov is a hardcore and realistic online first-person action RPG/Simulator with MMO features and story-driven walkthrough.",
-      "summaryJa": "Escape from Tarkov is a hardcore and realistic online first-person action RPG/Simulator with MMO features and story-driven walkthrough.",
-      "genres": [
-        "Shooter",
-        "Role-playing (RPG)",
-        "Simulator",
-        "Tactical"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "releaseDate": "2025-11-15",
-      "rating": 50.8,
-      "ratingCount": 305,
-      "hypes": 28,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 47.1,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe2au.jpg",
-      "storeUrls": {}
     },
     {
       "id": "igdb-7333",
@@ -20769,7 +20769,7 @@
       "id": "igdb-31558",
       "title": "WWE 2K18",
       "titleJa": "WWE 2K18",
-      "summary": "This latest entry in 2k Sports WWE series boasts a next generation graphics engine, the largest roster of any WWE game before it with the rosters updated gimmick sets and show stylings to closely resembles the current TV product, and the first WWE 2k only be released on current generation hardware.\n\nSeth Rollins was revealed to be the cover star, and the game's slogan is \"Be Like No One.\"",
+      "summary": "WWE 2K18 is a professional wrestling simulation built around the WWE promotion, pitting a roster of WWE, NXT and legendary Superstars against one another in licensed arenas. Bouts range from standard one-on-one matches up to eight-man matches, and a grapple carry system lets wrestlers drag opponents around ringside and into the backstage area.\n\nIn MyCareer a created wrestler works up the card on the road to WrestleMania, exploring WWE between matches by talking with Superstars, forming alliances and taking on quests, while the online Road to Glory mode sets created wrestlers against other players in events timed to real WWE pay-per-views. A creation suite covers custom Superstars, arenas, entrance videos and match types.",
       "summaryJa": "This latest entry in 2k Sports WWE series boasts a next generation graphics engine, the largest roster of any WWE game before it with the rosters updated gimmick sets and show stylings to closely resembles the current TV product, and the first WWE 2k only be released on current generation hardware.\n\nSeth Rollins was revealed to be the cover star, and the game's slogan is \"Be Like No One.\"",
       "genres": [
         "Fighting",
@@ -20923,7 +20923,7 @@
       ],
       "releaseDate": "2018-08-13",
       "rating": 75.1,
-      "ratingCount": 290,
+      "ratingCount": 291,
       "hypes": 6,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -21127,7 +21127,7 @@
       ],
       "releaseDate": "2022-06-10",
       "rating": 78.6,
-      "ratingCount": 255,
+      "ratingCount": 256,
       "hypes": 5,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -24891,30 +24891,6 @@
       "storeUrls": {}
     },
     {
-      "id": "igdb-24512",
-      "title": "Ostriv",
-      "titleJa": "Ostriv",
-      "summary": "Ostriv is a city-building game that puts you in a role of a governor of an 18th century Ukrainian town to challenge your creative skills and management abilities. \n \nOstriv aims to raise the bar of city-building experience by adding a huge amount of possibilities and removing annoying limitations. It allows for truly organic town layouts without the grid and angle restrictions on a three-dimensional landscape. The goal is to make player's creations to become alive and believable communities where real-life problems would arise, thus making the late game a new challenge rather than a repetitive chore.",
-      "summaryJa": "Ostriv is a city-building game that puts you in a role of a governor of an 18th century Ukrainian town to challenge your creative skills and management abilities. \n \nOstriv aims to raise the bar of city-building experience by adding a huge amount of possibilities and removing annoying limitations. It allows for truly organic town layouts without the grid and angle restrictions on a three-dimensional landscape. The goal is to make player's creations to become alive and believable communities where real-life problems would arise, thus making the late game a new challenge rather than a repetitive chore.",
-      "genres": [
-        "Simulator",
-        "Strategy",
-        "Indie"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "releaseDate": "2020-03-19",
-      "rating": 86.7,
-      "ratingCount": 15,
-      "hypes": 11,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 44.7,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20pt.jpg",
-      "storeUrls": {}
-    },
-    {
       "id": "igdb-152202",
       "title": "Avatar: Frontiers of Pandora",
       "titleJa": "Avatar: Frontiers of Pandora",
@@ -25058,6 +25034,39 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-152124",
+      "title": "Bramble: The Mountain King",
+      "titleJa": "Bramble: The Mountain King",
+      "summary": "Bramble: The Mountain King is a grim adventure set in a world inspired by dark, Nordic fables.\n\nExplore the beautiful yet dangerous and twisted land of Bramble in your endeavour to rescue your sister. Traverse a wondrous landscape and survive deadly encounters with Bramble's many hideous creatures.\n\nNot everything in Bramble is exactly how it seems - in this strange land with creatures big and small, you must be careful when to approach and when to hide. Many hungry and spiteful beasts lurk in these forests and caves. Watch your step....",
+      "summaryJa": "Bramble: The Mountain King is a grim adventure set in a world inspired by dark, Nordic fables.\n\nExplore the beautiful yet dangerous and twisted land of Bramble in your endeavour to rescue your sister. Traverse a wondrous landscape and survive deadly encounters with Bramble's many hideous creatures.\n\nNot everything in Bramble is exactly how it seems - in this strange land with creatures big and small, you must be careful when to approach and when to hide. Many hungry and spiteful beasts lurk in these forests and caves. Watch your step....",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "releaseDate": "2023-04-27",
+      "rating": 74.9,
+      "ratingCount": 87,
+      "hypes": 8,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 44.6,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6f01.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10004805",
+        "nintendo": "https://www.nintendo.com/store/products/bramble-the-mountain-king-switch/",
+        "xbox": "https://www.xbox.com/en-us/games/store/bramble-the-mountain-king/9NHDFTCL691C"
+      }
+    },
+    {
       "id": "igdb-125628",
       "title": "Tell Me Why",
       "titleJa": "Tell Me Why",
@@ -25133,7 +25142,7 @@
       ],
       "releaseDate": "2023-07-18",
       "rating": 83.9,
-      "ratingCount": 117,
+      "ratingCount": 118,
       "hypes": 4,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -25143,6 +25152,36 @@
         "playstation": "https://store.playstation.com/en-us/concept/10006160",
         "xbox": "https://www.xbox.com/en-US/games/store/viewfinder/9NJCVSSSX3R9",
         "nintendo": "https://www.nintendo.com/us/store/products/viewfinder-switch/"
+      }
+    },
+    {
+      "id": "igdb-377314",
+      "title": "Trails in the Sky 2nd Chapter",
+      "titleJa": "Trails in the Sky 2nd Chapter",
+      "summary": "A remake of the second installment in the main Trails series, serving as a direct sequel of Trails in the Sky 1st Chapter. The game follows Estelle as she sets out on a new adventure following the events of the previous game, where she will be joined by comrades both old and new.",
+      "summaryJa": "A remake of the second installment in the main Trails series, serving as a direct sequel of Trails in the Sky 1st Chapter. The game follows Estelle as she sets out on a new adventure following the events of the previous game, where she will be joined by comrades both old and new.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Turn-based strategy (TBS)",
+        "Adventure"
+      ],
+      "platforms": [
+        "Nintendo Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "releaseDate": "2026-09-17",
+      "rating": 91.7,
+      "ratingCount": 8,
+      "hypes": 12,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 44.5,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrhh.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10017650/",
+        "nintendo": "https://www.nintendo.com/us/store/products/trails-in-the-sky-2nd-chapter-switch/"
       }
     },
     {
@@ -25205,39 +25244,6 @@
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/10001902",
         "xbox": "https://www.xbox.com/en-us/games/store/evil-west/9MW581HCJPM6"
-      }
-    },
-    {
-      "id": "igdb-152124",
-      "title": "Bramble: The Mountain King",
-      "titleJa": "Bramble: The Mountain King",
-      "summary": "Bramble: The Mountain King is a grim adventure set in a world inspired by dark, Nordic fables.\n\nExplore the beautiful yet dangerous and twisted land of Bramble in your endeavour to rescue your sister. Traverse a wondrous landscape and survive deadly encounters with Bramble's many hideous creatures.\n\nNot everything in Bramble is exactly how it seems - in this strange land with creatures big and small, you must be careful when to approach and when to hide. Many hungry and spiteful beasts lurk in these forests and caves. Watch your step....",
-      "summaryJa": "Bramble: The Mountain King is a grim adventure set in a world inspired by dark, Nordic fables.\n\nExplore the beautiful yet dangerous and twisted land of Bramble in your endeavour to rescue your sister. Traverse a wondrous landscape and survive deadly encounters with Bramble's many hideous creatures.\n\nNot everything in Bramble is exactly how it seems - in this strange land with creatures big and small, you must be careful when to approach and when to hide. Many hungry and spiteful beasts lurk in these forests and caves. Watch your step....",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "Xbox",
-        "PS4",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "releaseDate": "2023-04-27",
-      "rating": 74.9,
-      "ratingCount": 86,
-      "hypes": 8,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 44.5,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6f01.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10004805",
-        "nintendo": "https://www.nintendo.com/store/products/bramble-the-mountain-king-switch/",
-        "xbox": "https://www.xbox.com/en-us/games/store/bramble-the-mountain-king/9NHDFTCL691C"
       }
     },
     {
@@ -27023,6 +27029,36 @@
       }
     },
     {
+      "id": "igdb-122666",
+      "title": "Teardown",
+      "titleJa": "Teardown",
+      "summary": "Prepare the perfect heist in this simulated and fully destructible voxel world. Tear down walls with vehicles or explosives to create shortcuts. Stack objects to reach higher. Use the environment to your advantage in the most creative way you can think of.",
+      "summaryJa": "Prepare the perfect heist in this simulated and fully destructible voxel world. Tear down walls with vehicles or explosives to create shortcuts. Stack objects to reach higher. Use the environment to your advantage in the most creative way you can think of.",
+      "genres": [
+        "Puzzle",
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2022-04-21",
+      "rating": 82.8,
+      "ratingCount": 67,
+      "hypes": 5,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 43.6,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7avn.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/teardown/9MVDW9JCKL8Z",
+        "playstation": "https://store.playstation.com/en-us/concept/10007904"
+      }
+    },
+    {
       "id": "igdb-143761",
       "title": "Pokémon Infinite Fusion",
       "titleJa": "Pokémon Infinite Fusion",
@@ -27151,33 +27187,6 @@
       "steamReviewLabel": null,
       "trendScore": 43.5,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2w6d.jpg",
-      "storeUrls": {}
-    },
-    {
-      "id": "igdb-381684",
-      "title": "Hollow Knight: Silksong - Sea of Sorrow",
-      "titleJa": "Hollow Knight: Silksong - Sea of Sorrow",
-      "summary": "Voyage across and beneath the salt-stricken seas in this thrilling nautically-themed expansion of Hollow Knight: Silksong, free for all players in 2026!",
-      "summaryJa": "Voyage across and beneath the salt-stricken seas in this thrilling nautically-themed expansion of Hollow Knight: Silksong, free for all players in 2026!",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "Xbox",
-        "PS4",
-        "PC",
-        "Nintendo Switch 2",
-        "PS5",
-        "Switch"
-      ],
-      "releaseDate": "2026-12-11",
-      "rating": 89.8,
-      "ratingCount": 12,
-      "hypes": 9,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 43.5,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxhx.jpg",
       "storeUrls": {}
     },
     {
@@ -28096,34 +28105,31 @@
       }
     },
     {
-      "id": "igdb-122666",
-      "title": "Teardown",
-      "titleJa": "Teardown",
-      "summary": "Prepare the perfect heist in this simulated and fully destructible voxel world. Tear down walls with vehicles or explosives to create shortcuts. Stack objects to reach higher. Use the environment to your advantage in the most creative way you can think of.",
-      "summaryJa": "Prepare the perfect heist in this simulated and fully destructible voxel world. Tear down walls with vehicles or explosives to create shortcuts. Stack objects to reach higher. Use the environment to your advantage in the most creative way you can think of.",
+      "id": "igdb-381684",
+      "title": "Hollow Knight: Silksong - Sea of Sorrow",
+      "titleJa": "Hollow Knight: Silksong - Sea of Sorrow",
+      "summary": "Voyage across and beneath the salt-stricken seas in this thrilling nautically-themed expansion of Hollow Knight: Silksong, free for all players in 2026!",
+      "summaryJa": "Voyage across and beneath the salt-stricken seas in this thrilling nautically-themed expansion of Hollow Knight: Silksong, free for all players in 2026!",
       "genres": [
-        "Puzzle",
-        "Simulator",
-        "Strategy",
-        "Indie"
+        "Adventure"
       ],
       "platforms": [
         "Xbox",
+        "PS4",
         "PC",
-        "PS5"
+        "Nintendo Switch 2",
+        "PS5",
+        "Switch"
       ],
-      "releaseDate": "2022-04-21",
-      "rating": 81.5,
-      "ratingCount": 66,
-      "hypes": 5,
+      "releaseDate": "2026-12-11",
+      "rating": 87.3,
+      "ratingCount": 13,
+      "hypes": 9,
       "currentPlayers": null,
       "steamReviewLabel": null,
       "trendScore": 43,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7avn.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/teardown/9MVDW9JCKL8Z",
-        "playstation": "https://store.playstation.com/en-us/concept/10007904"
-      }
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxhx.jpg",
+      "storeUrls": {}
     },
     {
       "id": "igdb-18849",
@@ -29150,6 +29156,42 @@
       }
     },
     {
+      "id": "igdb-10239",
+      "title": "Ark: Survival Evolved",
+      "titleJa": "方舟：生存进化",
+      "summary": "Ark: Survival Evolved is an open-world action-adventure survival game where players awaken stranded on a mysterious island populated by dinosaurs, prehistoric creatures, and mythical beasts. Gameplay revolves around gathering resources, crafting tools and structures, and taming creatures that can be ridden or used for combat and transportation. The game supports both single-player and multiplayer modes, with multiplayer servers allowing players to form tribes and compete or cooperate. Several expansion packs add new maps and storylines, and the game spawned an animated series, a remaster in Unreal Engine 5 titled Ark: Survival Ascended, and a planned sequel.",
+      "summaryJa": "Ark: Survival Evolved is an open-world action-adventure survival game where players awaken stranded on a mysterious island populated by dinosaurs, prehistoric creatures, and mythical beasts. Gameplay revolves around gathering resources, crafting tools and structures, and taming creatures that can be ridden or used for combat and transportation. The game supports both single-player and multiplayer modes, with multiplayer servers allowing players to form tribes and compete or cooperate. Several expansion packs add new maps and storylines, and the game spawned an animated series, a remaster in Unreal Engine 5 titled Ark: Survival Ascended, and a planned sequel.",
+      "genres": [
+        "Shooter",
+        "Role-playing (RPG)",
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "Google Stadia",
+        "Xbox",
+        "PS4",
+        "PC",
+        "Android",
+        "iOS",
+        "Switch"
+      ],
+      "releaseDate": "2017-08-27",
+      "rating": 68.3,
+      "ratingCount": 276,
+      "hypes": 5,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 42.5,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co493k.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/ark-survival-evolved/BNBLC4ZGFNKB",
+        "playstation": "https://store.playstation.com/en-us/concept/224802",
+        "nintendo": "https://www.nintendo.com/games/detail/ark-survival-evolved-switch/"
+      }
+    },
+    {
       "id": "igdb-5314",
       "title": "Hyrule Warriors",
       "titleJa": "Hyrule Warriors",
@@ -29258,42 +29300,6 @@
       "trendScore": 42.4,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2svr.jpg",
       "storeUrls": {}
-    },
-    {
-      "id": "igdb-10239",
-      "title": "Ark: Survival Evolved",
-      "titleJa": "方舟：生存进化",
-      "summary": "Ark: Survival Evolved is an open-world action-adventure survival game where players awaken stranded on a mysterious island populated by dinosaurs, prehistoric creatures, and mythical beasts. Gameplay revolves around gathering resources, crafting tools and structures, and taming creatures that can be ridden or used for combat and transportation. The game supports both single-player and multiplayer modes, with multiplayer servers allowing players to form tribes and compete or cooperate. Several expansion packs add new maps and storylines, and the game spawned an animated series, a remaster in Unreal Engine 5 titled Ark: Survival Ascended, and a planned sequel.",
-      "summaryJa": "Ark: Survival Evolved is an open-world action-adventure survival game where players awaken stranded on a mysterious island populated by dinosaurs, prehistoric creatures, and mythical beasts. Gameplay revolves around gathering resources, crafting tools and structures, and taming creatures that can be ridden or used for combat and transportation. The game supports both single-player and multiplayer modes, with multiplayer servers allowing players to form tribes and compete or cooperate. Several expansion packs add new maps and storylines, and the game spawned an animated series, a remaster in Unreal Engine 5 titled Ark: Survival Ascended, and a planned sequel.",
-      "genres": [
-        "Shooter",
-        "Role-playing (RPG)",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "Google Stadia",
-        "Xbox",
-        "PS4",
-        "PC",
-        "Android",
-        "iOS",
-        "Switch"
-      ],
-      "releaseDate": "2017-08-27",
-      "rating": 68.3,
-      "ratingCount": 275,
-      "hypes": 5,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 42.4,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co493k.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/ark-survival-evolved/BNBLC4ZGFNKB",
-        "playstation": "https://store.playstation.com/en-us/concept/224802",
-        "nintendo": "https://www.nintendo.com/games/detail/ark-survival-evolved-switch/"
-      }
     },
     {
       "id": "igdb-36872",
@@ -30229,7 +30235,7 @@
       ],
       "releaseDate": "2020-11-13",
       "rating": 75.3,
-      "ratingCount": 236,
+      "ratingCount": 237,
       "hypes": 3,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -30470,7 +30476,7 @@
       ],
       "releaseDate": "2022-11-29",
       "rating": 74.3,
-      "ratingCount": 101,
+      "ratingCount": 102,
       "hypes": 5,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -32284,36 +32290,6 @@
       }
     },
     {
-      "id": "igdb-377314",
-      "title": "Trails in the Sky 2nd Chapter",
-      "titleJa": "Trails in the Sky 2nd Chapter",
-      "summary": "A remake of the second installment in the main Trails series, serving as a direct sequel of Trails in the Sky 1st Chapter. The game follows Estelle as she sets out on a new adventure following the events of the previous game, where she will be joined by comrades both old and new.",
-      "summaryJa": "A remake of the second installment in the main Trails series, serving as a direct sequel of Trails in the Sky 1st Chapter. The game follows Estelle as she sets out on a new adventure following the events of the previous game, where she will be joined by comrades both old and new.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Turn-based strategy (TBS)",
-        "Adventure"
-      ],
-      "platforms": [
-        "Nintendo Switch 2",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "releaseDate": "2026-09-17",
-      "rating": 79.8,
-      "ratingCount": 7,
-      "hypes": 12,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 40.9,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrhh.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10017650/",
-        "nintendo": "https://www.nintendo.com/us/store/products/trails-in-the-sky-2nd-chapter-switch/"
-      }
-    },
-    {
       "id": "igdb-306154",
       "title": "Romancing SaGa 2: Revenge of the Seven",
       "titleJa": "Romancing SaGa 2: Revenge of the Seven",
@@ -33542,6 +33518,36 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-119374",
+      "title": "Final Fantasy VIII Remastered",
+      "titleJa": "Final Fantasy VIII Remastered",
+      "summary": "Final Fantasy VIII Remastered features upgraded character models, enhanced Guardian Forces and improved visual effects while preserving the original game’s story and pre-rendered backgrounds. It includes modern features such as achievements, controller support, and optional battle enhancements like 3x speed, no encounters and max stats.",
+      "summaryJa": "Final Fantasy VIII Remastered features upgraded character models, enhanced Guardian Forces and improved visual effects while preserving the original game’s story and pre-rendered backgrounds. It includes modern features such as achievements, controller support, and optional battle enhancements like 3x speed, no encounters and max stats.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "platforms": [
+        "PS4",
+        "PC",
+        "Xbox",
+        "Switch"
+      ],
+      "releaseDate": "2019-09-03",
+      "rating": 78.8,
+      "ratingCount": 40,
+      "hypes": 5,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 40.4,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobktf.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/final-fantasy-viii-remastered/9NNTSPSC35ZB",
+        "playstation": "https://store.playstation.com/en-us/concept/229480",
+        "nintendo": "https://www.nintendo.com/games/detail/final-fantasy-viii-remastered-switch/"
+      }
+    },
+    {
       "id": "igdb-132165",
       "title": "Observer: System Redux",
       "titleJa": "オブザーバー: システムリダックス",
@@ -33653,36 +33659,6 @@
       "storeUrls": {
         "nintendo": "https://www.nintendo.com/us/store/products/dragon-ball-gekishin-squadra-switch/",
         "playstation": "https://store.playstation.com/en-us/concept/10007638"
-      }
-    },
-    {
-      "id": "igdb-119374",
-      "title": "Final Fantasy VIII Remastered",
-      "titleJa": "Final Fantasy VIII Remastered",
-      "summary": "Final Fantasy VIII Remastered features upgraded character models, enhanced Guardian Forces and improved visual effects while preserving the original game’s story and pre-rendered backgrounds. It includes modern features such as achievements, controller support, and optional battle enhancements like 3x speed, no encounters and max stats.",
-      "summaryJa": "Final Fantasy VIII Remastered features upgraded character models, enhanced Guardian Forces and improved visual effects while preserving the original game’s story and pre-rendered backgrounds. It includes modern features such as achievements, controller support, and optional battle enhancements like 3x speed, no encounters and max stats.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "platforms": [
-        "PS4",
-        "PC",
-        "Xbox",
-        "Switch"
-      ],
-      "releaseDate": "2019-09-03",
-      "rating": 78.8,
-      "ratingCount": 39,
-      "hypes": 5,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 40.3,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobktf.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/final-fantasy-viii-remastered/9NNTSPSC35ZB",
-        "playstation": "https://store.playstation.com/en-us/concept/229480",
-        "nintendo": "https://www.nintendo.com/games/detail/final-fantasy-viii-remastered-switch/"
       }
     },
     {
@@ -34659,6 +34635,37 @@
       }
     },
     {
+      "id": "igdb-3239",
+      "title": "Space Engineers",
+      "titleJa": "Space Engineers",
+      "summary": "Space Engineers is a sandbox game about engineering, construction and maintenance of space works. Players build space ships and space stations of various sizes and utilization (civil and military), pilot ships and perform asteroid mining.\n\nSpace Engineers utilizes a realistic volumetric-based physics engine: all objects can be assembled, disassembled, damaged and destroyed.",
+      "summaryJa": "Space Engineers is a sandbox game about engineering, construction and maintenance of space works. Players build space ships and space stations of various sizes and utilization (civil and military), pilot ships and perform asteroid mining.\n\nSpace Engineers utilizes a realistic volumetric-based physics engine: all objects can be assembled, disassembled, damaged and destroyed.",
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "PS4",
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "releaseDate": "2019-02-28",
+      "rating": 72.9,
+      "ratingCount": 63,
+      "hypes": 5,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 39.8,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaw8.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10002535",
+        "xbox": "https://www.xbox.com/en-us/games/store/space-engineers/9NLV3X229LG1"
+      }
+    },
+    {
       "id": "igdb-154775",
       "title": "RoboCop: Rogue City",
       "titleJa": "RoboCop: Rogue City",
@@ -35051,37 +35058,6 @@
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/222041",
         "xbox": "https://www.xbox.com/en-us/games/store/virginia/C4VQ205DNR53"
-      }
-    },
-    {
-      "id": "igdb-3239",
-      "title": "Space Engineers",
-      "titleJa": "Space Engineers",
-      "summary": "Space Engineers is a sandbox game about engineering, construction and maintenance of space works. Players build space ships and space stations of various sizes and utilization (civil and military), pilot ships and perform asteroid mining.\n\nSpace Engineers utilizes a realistic volumetric-based physics engine: all objects can be assembled, disassembled, damaged and destroyed.",
-      "summaryJa": "Space Engineers is a sandbox game about engineering, construction and maintenance of space works. Players build space ships and space stations of various sizes and utilization (civil and military), pilot ships and perform asteroid mining.\n\nSpace Engineers utilizes a realistic volumetric-based physics engine: all objects can be assembled, disassembled, damaged and destroyed.",
-      "genres": [
-        "Simulator",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "PS4",
-        "PC",
-        "PS5",
-        "Xbox"
-      ],
-      "releaseDate": "2019-02-28",
-      "rating": 72.2,
-      "ratingCount": 62,
-      "hypes": 5,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 39.5,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaw8.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10002535",
-        "xbox": "https://www.xbox.com/en-us/games/store/space-engineers/9NLV3X229LG1"
       }
     },
     {
@@ -36161,6 +36137,30 @@
         "xbox": "https://www.xbox.com/en-us/games/store/spongebob-squarepants-battle-for-bikini-bottom---rehydrated/C35S5BRNWL70",
         "playstation": "https://store.playstation.com/en-us/concept/233372",
         "nintendo": "https://www.nintendo.com/games/detail/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-switch/"
+      }
+    },
+    {
+      "id": "igdb-103339",
+      "title": "Super Mario Party",
+      "titleJa": "Super Mario Party",
+      "summary": "Turn the tables on opponents as you race across the board to collect the most stars in the original four-player Mario Party series board game mode. Discover 80 mini-games packed with wildly different challenges, play with others online and enjoy this full-on frenzy with family and friends!",
+      "summaryJa": "Turn the tables on opponents as you race across the board to collect the most stars in the original four-player Mario Party series board game mode. Discover 80 mini-games packed with wildly different challenges, play with others online and enjoy this full-on frenzy with family and friends!",
+      "genres": [
+        "Card & Board Game"
+      ],
+      "platforms": [
+        "Switch"
+      ],
+      "releaseDate": "2018-10-05",
+      "rating": 70.2,
+      "ratingCount": 179,
+      "hypes": 3,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 38.9,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobaa9.jpg",
+      "storeUrls": {
+        "nintendo": "https://www.nintendo.com/games/detail/super-mario-party-switch/"
       }
     },
     {
@@ -37788,6 +37788,37 @@
       }
     },
     {
+      "id": "igdb-144072",
+      "title": "Hot Wheels Unleashed",
+      "titleJa": "Hot Wheels Unleashed",
+      "summary": "Collect the best vehicles in the Hot Wheels universe, build spectacular tracks and dive into breathtaking races. The most iconic and sought after Hot Wheels vehicles are waiting for you. Get ready to make them race at full speed!",
+      "summaryJa": "Collect the best vehicles in the Hot Wheels universe, build spectacular tracks and dive into breathtaking races. The most iconic and sought after Hot Wheels vehicles are waiting for you. Get ready to make them race at full speed!",
+      "genres": [
+        "Racing",
+        "Arcade"
+      ],
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "releaseDate": "2021-09-30",
+      "rating": 70.9,
+      "ratingCount": 67,
+      "hypes": 4,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 37.9,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2u4x.jpg",
+      "storeUrls": {
+        "nintendo": "https://www.nintendo.com/games/detail/hot-wheels-unleashed-switch/",
+        "playstation": "https://store.playstation.com/en-us/concept/10001874",
+        "xbox": "https://www.xbox.com/en-us/games/store/hot-wheels-unleashed/9NLCVDB447QZ"
+      }
+    },
+    {
       "id": "igdb-135940",
       "title": "Bomb Rush Cyberfunk",
       "titleJa": "Bomb Rush Cyberfunk",
@@ -38186,6 +38217,30 @@
       }
     },
     {
+      "id": "igdb-24512",
+      "title": "Ostriv",
+      "titleJa": "Ostriv",
+      "summary": "Ostriv is a city-building game that puts you in a role of a governor of an 18th century Ukrainian town to challenge your creative skills and management abilities. \n \nOstriv aims to raise the bar of city-building experience by adding a huge amount of possibilities and removing annoying limitations. It allows for truly organic town layouts without the grid and angle restrictions on a three-dimensional landscape. The goal is to make player's creations to become alive and believable communities where real-life problems would arise, thus making the late game a new challenge rather than a repetitive chore.",
+      "summaryJa": "Ostriv is a city-building game that puts you in a role of a governor of an 18th century Ukrainian town to challenge your creative skills and management abilities. \n \nOstriv aims to raise the bar of city-building experience by adding a huge amount of possibilities and removing annoying limitations. It allows for truly organic town layouts without the grid and angle restrictions on a three-dimensional landscape. The goal is to make player's creations to become alive and believable communities where real-life problems would arise, thus making the late game a new challenge rather than a repetitive chore.",
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "releaseDate": "2020-03-19",
+      "rating": 62.3,
+      "ratingCount": 16,
+      "hypes": 11,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 37.6,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20pt.jpg",
+      "storeUrls": {}
+    },
+    {
       "id": "igdb-265111",
       "title": "Chained Together",
       "titleJa": "Chained Together",
@@ -38209,37 +38264,6 @@
       "trendScore": 37.6,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaazz.jpg",
       "storeUrls": {}
-    },
-    {
-      "id": "igdb-144072",
-      "title": "Hot Wheels Unleashed",
-      "titleJa": "Hot Wheels Unleashed",
-      "summary": "Collect the best vehicles in the Hot Wheels universe, build spectacular tracks and dive into breathtaking races. The most iconic and sought after Hot Wheels vehicles are waiting for you. Get ready to make them race at full speed!",
-      "summaryJa": "Collect the best vehicles in the Hot Wheels universe, build spectacular tracks and dive into breathtaking races. The most iconic and sought after Hot Wheels vehicles are waiting for you. Get ready to make them race at full speed!",
-      "genres": [
-        "Racing",
-        "Arcade"
-      ],
-      "platforms": [
-        "Xbox",
-        "PS4",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "releaseDate": "2021-09-30",
-      "rating": 70.3,
-      "ratingCount": 66,
-      "hypes": 4,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 37.6,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2u4x.jpg",
-      "storeUrls": {
-        "nintendo": "https://www.nintendo.com/games/detail/hot-wheels-unleashed-switch/",
-        "playstation": "https://store.playstation.com/en-us/concept/10001874",
-        "xbox": "https://www.xbox.com/en-us/games/store/hot-wheels-unleashed/9NLCVDB447QZ"
-      }
     },
     {
       "id": "igdb-11423",
@@ -38959,8 +38983,8 @@
         "Switch"
       ],
       "releaseDate": "2020-04-28",
-      "rating": 73.2,
-      "ratingCount": 72,
+      "rating": 73,
+      "ratingCount": 73,
       "hypes": 3,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -39444,6 +39468,37 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-404673",
+      "title": "Resident Evil Veronica",
+      "titleJa": "Resident Evil Veronica",
+      "summary": "Claire Redfield returns to the forefront in this remake of the title originally released on the Dreamcast in 2000 and the following year on PlayStation 2. This new version preserves the essence of the original game while introducing modernized gameplay, a reimagined storyline, and vividly detailed graphics.",
+      "summaryJa": "Claire Redfield returns to the forefront in this remake of the title originally released on the Dreamcast in 2000 and the following year on PlayStation 2. This new version preserves the essence of the original game while introducing modernized gameplay, a reimagined storyline, and vividly detailed graphics.",
+      "genres": [
+        "Shooter",
+        "Puzzle",
+        "Adventure"
+      ],
+      "platforms": [
+        "Xbox",
+        "Nintendo Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2027-12-31",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 130,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 36.7,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsoe.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/-/9PJJK03LKJKB",
+        "nintendo": "https://www.nintendo.com/us/store/products/resident-evil-veronica-switch-2/",
+        "playstation": "https://store.playstation.com/en-us/concept/10020020"
+      }
+    },
+    {
       "id": "igdb-361820",
       "title": "Bubsy 4D",
       "titleJa": "Bubsy 4D",
@@ -39648,37 +39703,6 @@
       "trendScore": 36.6,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcb4.jpg",
       "storeUrls": {}
-    },
-    {
-      "id": "igdb-404673",
-      "title": "Resident Evil Veronica",
-      "titleJa": "Resident Evil Veronica",
-      "summary": "Claire Redfield returns to the forefront in this remake of the title originally released on the Dreamcast in 2000 and the following year on PlayStation 2. This new version preserves the essence of the original game while introducing modernized gameplay, a reimagined storyline, and vividly detailed graphics.",
-      "summaryJa": "Claire Redfield returns to the forefront in this remake of the title originally released on the Dreamcast in 2000 and the following year on PlayStation 2. This new version preserves the essence of the original game while introducing modernized gameplay, a reimagined storyline, and vividly detailed graphics.",
-      "genres": [
-        "Shooter",
-        "Puzzle",
-        "Adventure"
-      ],
-      "platforms": [
-        "Xbox",
-        "Nintendo Switch 2",
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2027-12-31",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 128,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 36.5,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsoe.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/-/9PJJK03LKJKB",
-        "nintendo": "https://www.nintendo.com/us/store/products/resident-evil-veronica-switch-2/",
-        "playstation": "https://store.playstation.com/en-us/concept/10020020"
-      }
     },
     {
       "id": "igdb-270354",
@@ -40686,6 +40710,39 @@
       }
     },
     {
+      "id": "igdb-164243",
+      "title": "Madison",
+      "titleJa": "Madison",
+      "summary": "Madison is a first person psychological horror game that delivers an immersive and terrifying experience. With the help of an instant camera, connect the human world with the beyond, take pictures and develop them by yourself. Solve puzzles, explore your surroundings and most importantly, survive.",
+      "summaryJa": "Madison is a first person psychological horror game that delivers an immersive and terrifying experience. With the help of an instant camera, connect the human world with the beyond, take pictures and develop them by yourself. Solve puzzles, explore your surroundings and most importantly, survive.",
+      "genres": [
+        "Puzzle",
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "releaseDate": "2022-07-08",
+      "rating": 73.6,
+      "ratingCount": 45,
+      "hypes": 3,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 35.9,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3mr1.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/madison/9NH3QTH5N007",
+        "nintendo": "https://www.nintendo.com/store/products/madison-switch/",
+        "playstation": "https://store.playstation.com/en-us/concept/10004909"
+      }
+    },
+    {
       "id": "igdb-116650",
       "title": "Cyber Shadow",
       "titleJa": "Cyber Shadow",
@@ -40742,39 +40799,6 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwq.jpg",
       "storeUrls": {
         "xbox": "https://www.xbox.com/en-us/games/store/clockwork-revolution/9p2rb6xcs4d4"
-      }
-    },
-    {
-      "id": "igdb-164243",
-      "title": "Madison",
-      "titleJa": "Madison",
-      "summary": "Madison is a first person psychological horror game that delivers an immersive and terrifying experience. With the help of an instant camera, connect the human world with the beyond, take pictures and develop them by yourself. Solve puzzles, explore your surroundings and most importantly, survive.",
-      "summaryJa": "Madison is a first person psychological horror game that delivers an immersive and terrifying experience. With the help of an instant camera, connect the human world with the beyond, take pictures and develop them by yourself. Solve puzzles, explore your surroundings and most importantly, survive.",
-      "genres": [
-        "Puzzle",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "Xbox",
-        "PS4",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "releaseDate": "2022-07-08",
-      "rating": 73.6,
-      "ratingCount": 44,
-      "hypes": 3,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 35.8,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3mr1.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/madison/9NH3QTH5N007",
-        "nintendo": "https://www.nintendo.com/store/products/madison-switch/",
-        "playstation": "https://store.playstation.com/en-us/concept/10004909"
       }
     },
     {
@@ -40962,6 +40986,40 @@
       "storeUrls": {
         "xbox": "https://www.xbox.com/en-us/games/store/costume-quest-2/BZ92FB6PWXFJ",
         "playstation": "https://store.playstation.com/en-us/concept/200682"
+      }
+    },
+    {
+      "id": "igdb-105623",
+      "title": "Endling: Extinction is Forever",
+      "titleJa": "Endling: Extinction is Forever",
+      "summary": "As the last mother fox on Earth, your cubs need all your care to survive in a merciless world that slowly destroys itself. You have to help them, teach them and save them. And you should never forget that extinction is forever.",
+      "summaryJa": "As the last mother fox on Earth, your cubs need all your care to survive in a merciless world that slowly destroys itself. You have to help them, teach them and save them. And you should never forget that extinction is forever.",
+      "genres": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "Xbox",
+        "PS4",
+        "Android",
+        "PC",
+        "iOS",
+        "PS5",
+        "Switch"
+      ],
+      "releaseDate": "2022-07-19",
+      "rating": 76.1,
+      "ratingCount": 31,
+      "hypes": 3,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 35.6,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6pmo.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/endling---extinction-is-forever/9P42DSXNCCDG",
+        "nintendo": "https://www.nintendo.com/games/detail/endling-extinction-is-forever-switch/",
+        "playstation": "https://store.playstation.com/en-us/concept/10001440"
       }
     },
     {
@@ -41847,7 +41905,7 @@
       ],
       "releaseDate": "2021-07-22",
       "rating": 71.7,
-      "ratingCount": 37,
+      "ratingCount": 38,
       "hypes": 3,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -42379,7 +42437,7 @@
       ],
       "releaseDate": "2015-01-23",
       "rating": 60.4,
-      "ratingCount": 70,
+      "ratingCount": 71,
       "hypes": 4,
       "currentPlayers": null,
       "steamReviewLabel": null,
@@ -43325,6 +43383,34 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8cac.jpg",
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/10003642"
+      }
+    },
+    {
+      "id": "igdb-288479",
+      "title": "Waltz and Jam",
+      "titleJa": "磕磕絆絆圓舞曲",
+      "summary": "Waltz is a pure and innocent soul who awoke in Downtown, and Jam is the lovable dog who was there waiting. Join them on this amazing and heartwarming journey.",
+      "summaryJa": "Waltz is a pure and innocent soul who awoke in Downtown, and Jam is the lovable dog who was there waiting. Join them on this amazing and heartwarming journey.",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "platforms": [
+        "Nintendo Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2026-12-03",
+      "rating": 82.5,
+      "ratingCount": 2,
+      "hypes": 6,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 33.4,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0pb.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10019609",
+        "nintendo": "https://www.nintendo.com/us/store/products/waltz-and-jam-switch-2"
       }
     },
     {
@@ -44298,34 +44384,6 @@
       "storeUrls": {}
     },
     {
-      "id": "igdb-288479",
-      "title": "Waltz and Jam",
-      "titleJa": "磕磕絆絆圓舞曲",
-      "summary": "Waltz is a pure and innocent soul who awoke in Downtown, and Jam is the lovable dog who was there waiting. Join them on this amazing and heartwarming journey.",
-      "summaryJa": "Waltz is a pure and innocent soul who awoke in Downtown, and Jam is the lovable dog who was there waiting. Join them on this amazing and heartwarming journey.",
-      "genres": [
-        "Puzzle",
-        "Adventure"
-      ],
-      "platforms": [
-        "Nintendo Switch 2",
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2026-12-03",
-      "rating": 85,
-      "ratingCount": 1,
-      "hypes": 6,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 32.5,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0pb.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10019609",
-        "nintendo": "https://www.nintendo.com/us/store/products/waltz-and-jam-switch-2"
-      }
-    },
-    {
       "id": "igdb-298696",
       "title": "Collector's Cove",
       "titleJa": "Collector's Cove",
@@ -44866,10 +44924,10 @@
       "releaseDate": "",
       "rating": null,
       "ratingCount": 0,
-      "hypes": 67,
+      "hypes": 68,
       "currentPlayers": null,
       "steamReviewLabel": null,
-      "trendScore": 31.7,
+      "trendScore": 31.8,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coblro.jpg",
       "storeUrls": {
         "xbox": "https://www.xbox.com/en-us/games/store/the-eternal-life-of-goldman/9p8crlxdgvsh",
@@ -45302,6 +45360,33 @@
       }
     },
     {
+      "id": "igdb-135993",
+      "title": "State of Decay 3",
+      "titleJa": "State of Decay 3",
+      "summary": "Unite to survive: push back the blood plague to reclaim the land's resources and carve out a life in the zombie apocalypse.",
+      "summaryJa": "Unite to survive: push back the blood plague to reclaim the land's resources and carve out a life in the zombie apocalypse.",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2027-12-31",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 63,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 31.3,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77x.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10017509",
+        "xbox": "https://www.xbox.com/en-US/games/store/state-of-decay-3/9N7RC4B4K05K/0010"
+      }
+    },
+    {
       "id": "igdb-396022",
       "title": "Serious Sam: Shatterverse",
       "titleJa": "Serious Sam: Shatterverse",
@@ -45327,33 +45412,6 @@
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/10009253",
         "xbox": "https://www.xbox.com/hr-HR/games/store/serious-sam-shatterverse/9nt48kc097vv"
-      }
-    },
-    {
-      "id": "igdb-135993",
-      "title": "State of Decay 3",
-      "titleJa": "State of Decay 3",
-      "summary": "Unite to survive: push back the blood plague to reclaim the land's resources and carve out a life in the zombie apocalypse.",
-      "summaryJa": "Unite to survive: push back the blood plague to reclaim the land's resources and carve out a life in the zombie apocalypse.",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "Xbox",
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2027-12-31",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 62,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 31.2,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77x.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10017509",
-        "xbox": "https://www.xbox.com/en-US/games/store/state-of-decay-3/9N7RC4B4K05K/0010"
       }
     },
     {
@@ -47392,35 +47450,6 @@
       "storeUrls": {}
     },
     {
-      "id": "igdb-22703",
-      "title": "Metal Gear Survive",
-      "titleJa": "Metal Gear Survive",
-      "summary": "In a struggle to stay alive on this harsh terrain filled with deadly creatures, soldiers who were previously on Motherbase now must work cooperatively in order to survive.",
-      "summaryJa": "In a struggle to stay alive on this harsh terrain filled with deadly creatures, soldiers who were previously on Motherbase now must work cooperatively in order to survive.",
-      "genres": [
-        "Shooter",
-        "Strategy",
-        "Adventure"
-      ],
-      "platforms": [
-        "PS4",
-        "PC",
-        "Xbox"
-      ],
-      "releaseDate": "2018-02-20",
-      "rating": 44.9,
-      "ratingCount": 39,
-      "hypes": 5,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 28.8,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27m5.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/223079",
-        "xbox": "https://www.xbox.com/en-us/games/store/metal-gear-survive/br6dlj4rdr9q"
-      }
-    },
-    {
       "id": "igdb-388427",
       "title": "Captain Tsubasa II: World Fighters",
       "titleJa": "Captain Tsubasa II: World Fighters",
@@ -47471,6 +47500,35 @@
       "trendScore": 28.8,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7wey.jpg",
       "storeUrls": {}
+    },
+    {
+      "id": "igdb-22703",
+      "title": "Metal Gear Survive",
+      "titleJa": "Metal Gear Survive",
+      "summary": "In a struggle to stay alive on this harsh terrain filled with deadly creatures, soldiers who were previously on Motherbase now must work cooperatively in order to survive.",
+      "summaryJa": "In a struggle to stay alive on this harsh terrain filled with deadly creatures, soldiers who were previously on Motherbase now must work cooperatively in order to survive.",
+      "genres": [
+        "Shooter",
+        "Strategy",
+        "Adventure"
+      ],
+      "platforms": [
+        "PS4",
+        "PC",
+        "Xbox"
+      ],
+      "releaseDate": "2018-02-20",
+      "rating": 44.9,
+      "ratingCount": 38,
+      "hypes": 5,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 28.7,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27m5.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/223079",
+        "xbox": "https://www.xbox.com/en-us/games/store/metal-gear-survive/br6dlj4rdr9q"
+      }
     },
     {
       "id": "igdb-345575",
@@ -47525,6 +47583,31 @@
         "xbox": "https://www.xbox.com/en-us/games/store/persona-6/9n6h2wjrzf39",
         "playstation": "https://store.playstation.com/en-us/concept/10009619/"
       }
+    },
+    {
+      "id": "igdb-339608",
+      "title": "Neverway",
+      "titleJa": "Neverway",
+      "summary": "After quitting her dead-end job, Fiona starts over on a farm and becomes the immortal herald of a dead god. Make friends, fight through horrors and pay your debt in this nightmarish life sim RPG.",
+      "summaryJa": "After quitting her dead-end job, Fiona starts over on a farm and becomes the immortal herald of a dead god. Make friends, fight through horrors and pay your debt in this nightmarish life sim RPG.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "PC",
+        "Switch"
+      ],
+      "releaseDate": "2027-12-31",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 44,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 28.6,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nlq.jpg",
+      "storeUrls": {}
     },
     {
       "id": "igdb-342853",
@@ -47599,31 +47682,6 @@
       "storeUrls": {
         "xbox": "https://www.xbox.com/en-US/games/store/zoopunk/9P9VXFZNRRKX/0010"
       }
-    },
-    {
-      "id": "igdb-339608",
-      "title": "Neverway",
-      "titleJa": "Neverway",
-      "summary": "After quitting her dead-end job, Fiona starts over on a farm and becomes the immortal herald of a dead god. Make friends, fight through horrors and pay your debt in this nightmarish life sim RPG.",
-      "summaryJa": "After quitting her dead-end job, Fiona starts over on a farm and becomes the immortal herald of a dead god. Make friends, fight through horrors and pay your debt in this nightmarish life sim RPG.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "PC",
-        "Switch"
-      ],
-      "releaseDate": "2027-12-31",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 43,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 28.5,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nlq.jpg",
-      "storeUrls": {}
     },
     {
       "id": "igdb-211470",
@@ -48320,6 +48378,30 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-325277",
+      "title": "Recur",
+      "titleJa": "Recur",
+      "summary": "A time-bending journey to the end of the world and back. Run, jump, and manipulate time to solve puzzles as the apocalypse unfolds. Can you stop the clock on disaster?",
+      "summaryJa": "A time-bending journey to the end of the world and back. Run, jump, and manipulate time to solve puzzles as the apocalypse unfolds. Can you stop the clock on disaster?",
+      "genres": [
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "releaseDate": "",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 38,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 27.6,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co954a.jpg",
+      "storeUrls": {}
+    },
+    {
       "id": "igdb-388448",
       "title": "Another Eden Begins",
       "titleJa": "Another Eden Begins",
@@ -48345,30 +48427,6 @@
       "storeUrls": {
         "nintendo": "https://www.nintendo.com/us/store/products/another-eden-begins-switch/"
       }
-    },
-    {
-      "id": "igdb-325277",
-      "title": "Recur",
-      "titleJa": "Recur",
-      "summary": "A time-bending journey to the end of the world and back. Run, jump, and manipulate time to solve puzzles as the apocalypse unfolds. Can you stop the clock on disaster?",
-      "summaryJa": "A time-bending journey to the end of the world and back. Run, jump, and manipulate time to solve puzzles as the apocalypse unfolds. Can you stop the clock on disaster?",
-      "genres": [
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "releaseDate": "",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 37,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 27.4,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co954a.jpg",
-      "storeUrls": {}
     },
     {
       "id": "igdb-279625",
@@ -49497,7 +49555,7 @@
         "PC",
         "PS5"
       ],
-      "releaseDate": "2027-01-28",
+      "releaseDate": "2027-02-25",
       "rating": null,
       "ratingCount": 0,
       "hypes": 31,
@@ -50509,6 +50567,34 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-348205",
+      "title": "At Fate's End",
+      "titleJa": "At Fate's End",
+      "summary": "At Fate’s End is an action-adventure game where you fight the ones you love and your skill tree is your family tree. Explore a lush fantasy world, defeat the foul creatures of the realm, and face your estranged siblings in intense, emotional duels to decide your family’s fate.",
+      "summaryJa": "At Fate’s End is an action-adventure game where you fight the ones you love and your skill tree is your family tree. Explore a lush fantasy world, defeat the foul creatures of the realm, and face your estranged siblings in intense, emotional duels to decide your family’s fate.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2027-12-31",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 26,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 24.8,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwy.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10015475",
+        "xbox": "https://www.xbox.com/en-us/games/store/at-fates-end/9nzdl3cl3vm4"
+      }
+    },
+    {
       "id": "igdb-347662",
       "title": "Blighted",
       "titleJa": "Blighted",
@@ -50719,34 +50805,6 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8ai.jpg",
       "storeUrls": {
         "nintendo": "https://www.nintendo.com/us/store/products/xenoblade-genesis-switch-2/"
-      }
-    },
-    {
-      "id": "igdb-348205",
-      "title": "At Fate's End",
-      "titleJa": "At Fate's End",
-      "summary": "At Fate’s End is an action-adventure game where you fight the ones you love and your skill tree is your family tree. Explore a lush fantasy world, defeat the foul creatures of the realm, and face your estranged siblings in intense, emotional duels to decide your family’s fate.",
-      "summaryJa": "At Fate’s End is an action-adventure game where you fight the ones you love and your skill tree is your family tree. Explore a lush fantasy world, defeat the foul creatures of the realm, and face your estranged siblings in intense, emotional duels to decide your family’s fate.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "Xbox",
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2027-12-31",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 25,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 24.5,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwy.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10015475",
-        "xbox": "https://www.xbox.com/en-us/games/store/at-fates-end/9nzdl3cl3vm4"
       }
     },
     {
@@ -51567,6 +51625,34 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-434476",
+      "title": "Resident Evil Requiem: Echoes of Spencer",
+      "titleJa": "Resident Evil Requiem: Echoes of Spencer",
+      "summary": "Echoes of Spencer follows the mission of the young Hound Wolf Squad member Canine. Facing nearly insurmountable odds, each step is a fight for his life as the stage is set for the events leading up to Resident Evil Requiem.",
+      "summaryJa": "Echoes of Spencer follows the mission of the young Hound Wolf Squad member Canine. Facing nearly insurmountable odds, each step is a fight for his life as the stage is set for the events leading up to Resident Evil Requiem.",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "Xbox",
+        "Nintendo Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2027-03-19",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 22,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 23.6,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1cz.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-US/games/store/resident-evil-requiem-echoes-of-spencer/9nl2qv9tp921",
+        "playstation": "https://store.playstation.com/en-us/product/UP0102-PPSA30803_00-REREQUIEMDLC0100"
+      }
+    },
+    {
       "id": "igdb-389436",
       "title": "Rev. Noir",
       "titleJa": "Rev. Noir",
@@ -51763,34 +51849,6 @@
       "trendScore": 23.6,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wp1.jpg",
       "storeUrls": {}
-    },
-    {
-      "id": "igdb-434476",
-      "title": "Resident Evil Requiem: Echoes of Spencer",
-      "titleJa": "Resident Evil Requiem: Echoes of Spencer",
-      "summary": "Echoes of Spencer follows the mission of the young Hound Wolf Squad member Canine. Facing nearly insurmountable odds, each step is a fight for his life as the stage is set for the events leading up to Resident Evil Requiem.",
-      "summaryJa": "Echoes of Spencer follows the mission of the young Hound Wolf Squad member Canine. Facing nearly insurmountable odds, each step is a fight for his life as the stage is set for the events leading up to Resident Evil Requiem.",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "Xbox",
-        "Nintendo Switch 2",
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2027-03-19",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 21,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 23.2,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1cz.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-US/games/store/resident-evil-requiem-echoes-of-spencer/9nl2qv9tp921",
-        "playstation": "https://store.playstation.com/en-us/product/UP0102-PPSA30803_00-REREQUIEMDLC0100"
-      }
     },
     {
       "id": "igdb-434455",
@@ -53138,6 +53196,30 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-203610",
+      "title": "Escape from Tarkov: Arena",
+      "titleJa": "Escape from Tarkov: Arena",
+      "summary": "Escape from Tarkov Arena is a standalone game project - a session-based multiplayer first-person shooter for PC with all the known and beloved hardcore game mechanics of Escape from Tarkov.\nPlayers will take part in gladiatorial battles in various arenas of the city of Tarkov, organized by a mysterious group of Arena Masters led by the Host.\n\nThe game will feature various PvP and PvE game modes, ratings, weapon and gear unlocks and unique features for owners of the main Escape from Tarkov game, like the ability to play as your main profile character.",
+      "summaryJa": "Escape from Tarkov Arena is a standalone game project - a session-based multiplayer first-person shooter for PC with all the known and beloved hardcore game mechanics of Escape from Tarkov.\nPlayers will take part in gladiatorial battles in various arenas of the city of Tarkov, organized by a mysterious group of Arena Masters led by the Host.\n\nThe game will feature various PvP and PvE game modes, ratings, weapon and gear unlocks and unique features for owners of the main Escape from Tarkov game, like the ability to play as your main profile character.",
+      "genres": [
+        "Shooter",
+        "Strategy",
+        "Tactical"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "releaseDate": "",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 18,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 22.1,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxnk.jpg",
+      "storeUrls": {}
+    },
+    {
       "id": "igdb-194855",
       "title": "The Bornless",
       "titleJa": "The Bornless",
@@ -53468,6 +53550,31 @@
       }
     },
     {
+      "id": "igdb-394664",
+      "title": "Cordura",
+      "titleJa": "Cordura",
+      "summary": "Cordura is a 4-player online co-op psychological horror where sanity is your most scarce resource. Venture together into shifting procedural Victorian labyrinths where the environment is never the same. Lose your sanity and the Night will mimic your team to feed your paranoia. Extract and survive.",
+      "summaryJa": "Cordura is a 4-player online co-op psychological horror where sanity is your most scarce resource. Venture together into shifting procedural Victorian labyrinths where the environment is never the same. Lose your sanity and the Night will mimic your team to feed your paranoia. Extract and survive.",
+      "genres": [
+        "Adventure"
+      ],
+      "platforms": [
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 17,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 21.7,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrbi.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10018727"
+      }
+    },
+    {
       "id": "igdb-393105",
       "title": "Pokémon Winds",
       "titleJa": "Pokémon Winds",
@@ -53782,30 +53889,6 @@
       "storeUrls": {}
     },
     {
-      "id": "igdb-203610",
-      "title": "Escape from Tarkov: Arena",
-      "titleJa": "Escape from Tarkov: Arena",
-      "summary": "Escape from Tarkov Arena is a standalone game project - a session-based multiplayer first-person shooter for PC with all the known and beloved hardcore game mechanics of Escape from Tarkov.\nPlayers will take part in gladiatorial battles in various arenas of the city of Tarkov, organized by a mysterious group of Arena Masters led by the Host.\n\nThe game will feature various PvP and PvE game modes, ratings, weapon and gear unlocks and unique features for owners of the main Escape from Tarkov game, like the ability to play as your main profile character.",
-      "summaryJa": "Escape from Tarkov Arena is a standalone game project - a session-based multiplayer first-person shooter for PC with all the known and beloved hardcore game mechanics of Escape from Tarkov.\nPlayers will take part in gladiatorial battles in various arenas of the city of Tarkov, organized by a mysterious group of Arena Masters led by the Host.\n\nThe game will feature various PvP and PvE game modes, ratings, weapon and gear unlocks and unique features for owners of the main Escape from Tarkov game, like the ability to play as your main profile character.",
-      "genres": [
-        "Shooter",
-        "Strategy",
-        "Tactical"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "releaseDate": "",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 17,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 21.7,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxnk.jpg",
-      "storeUrls": {}
-    },
-    {
       "id": "igdb-176885",
       "title": "Soundsphere",
       "titleJa": "Soundsphere",
@@ -53951,31 +54034,6 @@
         "xbox": "https://www.xbox.com/en-us/games/store/trine-6-together-in-time/9plfqp2956ps",
         "playstation": "https://store.playstation.com/en-us/concept/10071867",
         "nintendo": "https://www.nintendo.com/us/store/products/trine-6-together-in-time-switch-2/"
-      }
-    },
-    {
-      "id": "igdb-394664",
-      "title": "Cordura",
-      "titleJa": "Cordura",
-      "summary": "Cordura is a 4-player online co-op psychological horror where sanity is your most scarce resource. Venture together into shifting procedural Victorian labyrinths where the environment is never the same. Lose your sanity and the Night will mimic your team to feed your paranoia. Extract and survive.",
-      "summaryJa": "Cordura is a 4-player online co-op psychological horror where sanity is your most scarce resource. Venture together into shifting procedural Victorian labyrinths where the environment is never the same. Lose your sanity and the Night will mimic your team to feed your paranoia. Extract and survive.",
-      "genres": [
-        "Adventure"
-      ],
-      "platforms": [
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 16,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 21.3,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrbi.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10018727"
       }
     },
     {
@@ -57140,6 +57198,35 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-405445",
+      "title": "Muramasa: Revenant Blades",
+      "titleJa": "Muramasa: Revenant Blades",
+      "summary": "Vanillaware x Marvelous present an action RPG for the ages. Hack and slash your way through a world of restless spirits and Demon Blades. The tales of six fabled protagonists of Japan's Genroku era, each with their own unique fighting style, are about to unfold.",
+      "summaryJa": "Vanillaware x Marvelous present an action RPG for the ages. Hack and slash your way through a world of restless spirits and Demon Blades. The tales of six fabled protagonists of Japan's Genroku era, each with their own unique fighting style, are about to unfold.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Hack and slash/Beat 'em up",
+        "Adventure"
+      ],
+      "platforms": [
+        "Nintendo Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "releaseDate": "2027-02-04",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 12,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 19.3,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvj5.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10018932"
+      }
+    },
+    {
       "id": "igdb-405150",
       "title": "Signet City",
       "titleJa": "Signet City",
@@ -57763,6 +57850,26 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-262905",
+      "title": "Cyberpunk 2",
+      "titleJa": "Cyberpunk 2",
+      "summary": "A sequel to Cyberpunk 2077 planned as the next major Cyberpunk project after the release of Phantom Liberty.",
+      "summaryJa": "A sequel to Cyberpunk 2077 planned as the next major Cyberpunk project after the release of Phantom Liberty.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "platforms": [],
+      "releaseDate": "",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 12,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 19.3,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaozc.jpg",
+      "storeUrls": {}
+    },
+    {
       "id": "igdb-255093",
       "title": "Blade Runner 2033: Labyrinth",
       "titleJa": "Blade Runner 2033: Labyrinth",
@@ -58238,35 +58345,6 @@
       "trendScore": 18.7,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8yy.jpg",
       "storeUrls": {}
-    },
-    {
-      "id": "igdb-405445",
-      "title": "Muramasa: Revenant Blades",
-      "titleJa": "Muramasa: Revenant Blades",
-      "summary": "Vanillaware x Marvelous present an action RPG for the ages. Hack and slash your way through a world of restless spirits and Demon Blades. The tales of six fabled protagonists of Japan's Genroku era, each with their own unique fighting style, are about to unfold.",
-      "summaryJa": "Vanillaware x Marvelous present an action RPG for the ages. Hack and slash your way through a world of restless spirits and Demon Blades. The tales of six fabled protagonists of Japan's Genroku era, each with their own unique fighting style, are about to unfold.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Hack and slash/Beat 'em up",
-        "Adventure"
-      ],
-      "platforms": [
-        "Nintendo Switch 2",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "releaseDate": "2027-02-04",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 11,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 18.7,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvj5.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10018932"
-      }
     },
     {
       "id": "igdb-405433",
@@ -59014,26 +59092,6 @@
       "steamReviewLabel": null,
       "trendScore": 18.7,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7bf.jpg",
-      "storeUrls": {}
-    },
-    {
-      "id": "igdb-262905",
-      "title": "Cyberpunk 2",
-      "titleJa": "Cyberpunk 2",
-      "summary": "A sequel to Cyberpunk 2077 planned as the next major Cyberpunk project after the release of Phantom Liberty.",
-      "summaryJa": "A sequel to Cyberpunk 2077 planned as the next major Cyberpunk project after the release of Phantom Liberty.",
-      "genres": [
-        "Role-playing (RPG)"
-      ],
-      "platforms": [],
-      "releaseDate": "",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 11,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 18.7,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaozc.jpg",
       "storeUrls": {}
     },
     {
@@ -63111,6 +63169,35 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-261147",
+      "title": "Corpse Party II: Darkness Distortion",
+      "titleJa": "Corpse Party II: Darkness Distortion",
+      "summary": "Corpse Party II: Darkness Distortion follows three high school friends; Haruka Nanami, Nemu Takanashi, and Maria Hitsugi, as they explore the Amare Est Vivere Hospital, testing a local urban legend as the streamer Nemu seeks to boost her subscriber count. Unfortunately for the three girls, the legend of “Ayame’s Mercy” is true, and they trigger a decades-old curse that sends them into a dark realm. Together they must avoid the vengeful spirit of Ayame Kirishima and other horrors from the hospital’s dark past as they search for a way to dispel Ayame’s curse once and for all.",
+      "summaryJa": "Corpse Party II: Darkness Distortion follows three high school friends; Haruka Nanami, Nemu Takanashi, and Maria Hitsugi, as they explore the Amare Est Vivere Hospital, testing a local urban legend as the streamer Nemu seeks to boost her subscriber count. Unfortunately for the three girls, the legend of “Ayame’s Mercy” is true, and they trigger a decades-old curse that sends them into a dark realm. Together they must avoid the vengeful spirit of Ayame Kirishima and other horrors from the hospital’s dark past as they search for a way to dispel Ayame’s curse once and for all.",
+      "genres": [
+        "Adventure",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PS4",
+        "Nintendo Switch 2",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "releaseDate": "2027-07-22",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 8,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 16.5,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9td1.jpg",
+      "storeUrls": {
+        "playstation": "https://store.playstation.com/en-us/concept/10004041"
+      }
+    },
+    {
       "id": "igdb-259871",
       "title": "Daba: Land of Water Scar",
       "titleJa": "Daba: Land of Water Scar",
@@ -63775,31 +63862,6 @@
       "storeUrls": {
         "playstation": "https://store.playstation.com/en-us/concept/10019807"
       }
-    },
-    {
-      "id": "igdb-379608",
-      "title": "My Winter Car",
-      "titleJa": "My Winter Car",
-      "summary": "My Winter Car is the ultimate challenge for project car owning, building, fixing, tuning and maintenance simulator. Sequel to My Summer Car, but with added challenge for those who can master the original game!",
-      "summaryJa": "My Winter Car is the ultimate challenge for project car owning, building, fixing, tuning and maintenance simulator. Sequel to My Summer Car, but with added challenge for those who can master the original game!",
-      "genres": [
-        "Racing",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "releaseDate": "2025-12-29",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 7,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 15.6,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawz3.jpg",
-      "storeUrls": {}
     },
     {
       "id": "igdb-378426",
@@ -64782,35 +64844,6 @@
       "storeUrls": {}
     },
     {
-      "id": "igdb-261147",
-      "title": "Corpse Party II: Darkness Distortion",
-      "titleJa": "Corpse Party II: Darkness Distortion",
-      "summary": "Corpse Party II: Darkness Distortion follows three high school friends; Haruka Nanami, Nemu Takanashi, and Maria Hitsugi, as they explore the Amare Est Vivere Hospital, testing a local urban legend as the streamer Nemu seeks to boost her subscriber count. Unfortunately for the three girls, the legend of “Ayame’s Mercy” is true, and they trigger a decades-old curse that sends them into a dark realm. Together they must avoid the vengeful spirit of Ayame Kirishima and other horrors from the hospital’s dark past as they search for a way to dispel Ayame’s curse once and for all.",
-      "summaryJa": "Corpse Party II: Darkness Distortion follows three high school friends; Haruka Nanami, Nemu Takanashi, and Maria Hitsugi, as they explore the Amare Est Vivere Hospital, testing a local urban legend as the streamer Nemu seeks to boost her subscriber count. Unfortunately for the three girls, the legend of “Ayame’s Mercy” is true, and they trigger a decades-old curse that sends them into a dark realm. Together they must avoid the vengeful spirit of Ayame Kirishima and other horrors from the hospital’s dark past as they search for a way to dispel Ayame’s curse once and for all.",
-      "genres": [
-        "Adventure",
-        "Visual Novel"
-      ],
-      "platforms": [
-        "PS4",
-        "Nintendo Switch 2",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "releaseDate": "2027-07-22",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 7,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 15.6,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9td1.jpg",
-      "storeUrls": {
-        "playstation": "https://store.playstation.com/en-us/concept/10004041"
-      }
-    },
-    {
       "id": "igdb-258341",
       "title": "Neo Junk City",
       "titleJa": "Neo Junk City",
@@ -65761,7 +65794,7 @@
       "platforms": [
         "PC"
       ],
-      "releaseDate": "2026-12-31",
+      "releaseDate": "2027-01-18",
       "rating": null,
       "ratingCount": 0,
       "hypes": 6,
@@ -66931,6 +66964,32 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-432866",
+      "title": "Breathless",
+      "titleJa": "Breathless",
+      "summary": "A storm sank your ship, and you wake up in an air pocket inside the capsized wreck. Hunt for air, slip past sharks and hold on to your sanity. It's not just your life at stake: up on the surface, your children are in even greater danger. Survive at any cost. Keep your promise to come home.",
+      "summaryJa": "A storm sank your ship, and you wake up in an air pocket inside the capsized wreck. Hunt for air, slip past sharks and hold on to your sanity. It's not just your life at stake: up on the surface, your children are in even greater danger. Survive at any cost. Keep your promise to come home.",
+      "genres": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "releaseDate": "2028-12-31",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 5,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 13.5,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduir.jpg",
+      "storeUrls": {}
+    },
+    {
       "id": "igdb-432863",
       "title": "Alien Trilogy: Definitive Edition",
       "titleJa": "Alien Trilogy: Definitive Edition",
@@ -67269,6 +67328,30 @@
       "storeUrls": {
         "xbox": "https://www.xbox.com/en-us/games/store/gravhounds/9pbg4mtm3jjc"
       }
+    },
+    {
+      "id": "igdb-405107",
+      "title": "Clowntown",
+      "titleJa": "Clowntown",
+      "summary": "An off-beat co-op party campaign for 2-8 clowns. Collaborate or sabotage your way through hand-crafted action puzzles and evolving minigames that will have you laughing, screaming, and honking with your friends.",
+      "summaryJa": "An off-beat co-op party campaign for 2-8 clowns. Collaborate or sabotage your way through hand-crafted action puzzles and evolving minigames that will have you laughing, screaming, and honking with your friends.",
+      "genres": [
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "releaseDate": "2027-01-18",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 5,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 13.5,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc74z.jpg",
+      "storeUrls": {}
     },
     {
       "id": "igdb-405077",
@@ -68434,7 +68517,7 @@
       "id": "igdb-338685",
       "title": "Lenin Street Geek Shop",
       "titleJa": "列宁街小卖部",
-      "summary": "Become a shopkeeper in the first geek store in a snowy 2000s town: sell CDs, snacks, and fan merch, influence your customers' lives, get involved in shady business, and grow your small store.",
+      "summary": "Become a shopkeeper in the first geek store in a snowy 2000s town: sell CDs, snacks, and fan merch, influence your customers' lives, get involved in shady business, and grow your small store!",
       "summaryJa": "Become a shopkeeper in the first geek store in a snowy 2000s town: sell CDs, snacks, and fan merch, influence your customers' lives, get involved in shady business, and grow your small store.",
       "genres": [
         "Simulator",
@@ -68451,7 +68534,7 @@
       "currentPlayers": null,
       "steamReviewLabel": null,
       "trendScore": 13.5,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5qw.jpg",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe31q.jpg",
       "storeUrls": {}
     },
     {
@@ -69022,7 +69105,7 @@
       "platforms": [
         "PC"
       ],
-      "releaseDate": "2026-12-31",
+      "releaseDate": "2027-12-31",
       "rating": null,
       "ratingCount": 0,
       "hypes": 5,
@@ -69927,32 +70010,6 @@
       "steamReviewLabel": null,
       "trendScore": 12.1,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduor.jpg",
-      "storeUrls": {}
-    },
-    {
-      "id": "igdb-432866",
-      "title": "Breathless",
-      "titleJa": "Breathless",
-      "summary": "A storm sank your ship, and you wake up in an air pocket inside the capsized wreck. Hunt for air, slip past sharks and hold on to your sanity. It's not just your life at stake: up on the surface, your children are in even greater danger. Survive at any cost. Keep your promise to come home.",
-      "summaryJa": "A storm sank your ship, and you wake up in an air pocket inside the capsized wreck. Hunt for air, slip past sharks and hold on to your sanity. It's not just your life at stake: up on the surface, your children are in even greater danger. Survive at any cost. Keep your promise to come home.",
-      "genres": [
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "Xbox",
-        "PC",
-        "PS5"
-      ],
-      "releaseDate": "2028-12-31",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 4,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 12.1,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduir.jpg",
       "storeUrls": {}
     },
     {
@@ -72193,32 +72250,6 @@
       "storeUrls": {}
     },
     {
-      "id": "igdb-347840",
-      "title": "A Heavy Morning",
-      "titleJa": "A Heavy Morning",
-      "summary": "You know the feeling of struggling to get out of bed? In A Heavy Morning, you will play as a young girl battling with her own mind. Your only objective? Get out of bed and get to work on time.",
-      "summaryJa": "You know the feeling of struggling to get out of bed? In A Heavy Morning, you will play as a young girl battling with her own mind. Your only objective? Get out of bed and get to work on time.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "Xbox",
-        "PC"
-      ],
-      "releaseDate": "2027-03-02",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 4,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 12.1,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y1a.jpg",
-      "storeUrls": {
-        "xbox": "https://www.xbox.com/en-us/games/store/-/9MX37BG3RMX9"
-      }
-    },
-    {
       "id": "igdb-347825",
       "title": "Heidi's Legacy: Mountains Calling",
       "titleJa": "海蒂的馈赠：大山在呼唤",
@@ -72337,29 +72368,6 @@
       "steamReviewLabel": null,
       "trendScore": 12.1,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsbp.jpg",
-      "storeUrls": {}
-    },
-    {
-      "id": "igdb-345843",
-      "title": "Shape Sender Deluxe",
-      "titleJa": "Shape Sender Deluxe",
-      "summary": "Solve physics puzzles with magnets, springs, portals, fans, and more while your new best friend Sendy helps you along the way! But maybe keep an eye on him, he's been acting a little … strange, lately.",
-      "summaryJa": "Solve physics puzzles with magnets, springs, portals, fans, and more while your new best friend Sendy helps you along the way! But maybe keep an eye on him, he's been acting a little … strange, lately.",
-      "genres": [
-        "Indie"
-      ],
-      "platforms": [
-        "PC",
-        "Switch"
-      ],
-      "releaseDate": "2026-12-31",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 4,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 12.1,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y7c.jpg",
       "storeUrls": {}
     },
     {
@@ -76060,6 +76068,30 @@
       "storeUrls": {}
     },
     {
+      "id": "igdb-388917",
+      "title": "Toymaker: Threads of Joy",
+      "titleJa": "Toymaker: Threads of Joy",
+      "summary": "Toymaker is a toy-crafting and store management simulator set in the 1910s Spain. Meet unique customers and colorful locals in a bustling city, and discover a magical story based on a folk legend. Follow two different mythic paths, and change the future of your hometown!",
+      "summaryJa": "Toymaker is a toy-crafting and store management simulator set in the 1910s Spain. Meet unique customers and colorful locals in a bustling city, and discover a magical story based on a folk legend. Follow two different mythic paths, and change the future of your hometown!",
+      "genres": [
+        "Simulator",
+        "Indie",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "releaseDate": "2027-01-18",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 3,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 10.4,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobgzr.jpg",
+      "storeUrls": {}
+    },
+    {
       "id": "igdb-388798",
       "title": "Cold Rails",
       "titleJa": "Cold Rails",
@@ -76456,30 +76488,6 @@
       "steamReviewLabel": null,
       "trendScore": 10.4,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9vw.jpg",
-      "storeUrls": {}
-    },
-    {
-      "id": "igdb-381563",
-      "title": "Dungeon Gambler: All In, No Out",
-      "titleJa": "Dungeon Gambler: All In, No Out",
-      "summary": "Hit the jackpot in this gambling-infused dungeon crawler. Pay what you owe. Survive the dungeon. Play your cards close to your chest and defeat Skelly.",
-      "summaryJa": "Hit the jackpot in this gambling-infused dungeon crawler. Pay what you owe. Survive the dungeon. Play your cards close to your chest and defeat Skelly.",
-      "genres": [
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "releaseDate": "2026-12-31",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 3,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 10.4,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc71z.jpg",
       "storeUrls": {}
     },
     {
@@ -77548,7 +77556,7 @@
       "platforms": [
         "PC"
       ],
-      "releaseDate": "2026-12-31",
+      "releaseDate": "2027-12-31",
       "rating": null,
       "ratingCount": 0,
       "hypes": 3,
@@ -77727,6 +77735,32 @@
       "trendScore": 10.4,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xo1.jpg",
       "storeUrls": {}
+    },
+    {
+      "id": "igdb-347840",
+      "title": "A Heavy Morning",
+      "titleJa": "A Heavy Morning",
+      "summary": "You know the feeling of struggling to get out of bed? In A Heavy Morning, you will play as a young girl battling with her own mind. Your only objective? Get out of bed and get to work on time.",
+      "summaryJa": "You know the feeling of struggling to get out of bed? In A Heavy Morning, you will play as a young girl battling with her own mind. Your only objective? Get out of bed and get to work on time.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "platforms": [
+        "Xbox",
+        "PC"
+      ],
+      "releaseDate": "2027-03-02",
+      "rating": null,
+      "ratingCount": 0,
+      "hypes": 3,
+      "currentPlayers": null,
+      "steamReviewLabel": null,
+      "trendScore": 10.4,
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y1a.jpg",
+      "storeUrls": {
+        "xbox": "https://www.xbox.com/en-us/games/store/-/9MX37BG3RMX9"
+      }
     },
     {
       "id": "igdb-347748",
@@ -79674,30 +79708,6 @@
       "steamReviewLabel": null,
       "trendScore": 10.4,
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co95uq.jpg",
-      "storeUrls": {}
-    },
-    {
-      "id": "igdb-301328",
-      "title": "Serial World",
-      "titleJa": "Serial World",
-      "summary": "\"SerialWorld\" is a comedic yet serious RPG. Whether you've played deck-building games before or not, everyone can enjoy this adventurous tale. Embark on a journey into the mysterious world to solve the city's disturbances!",
-      "summaryJa": "\"SerialWorld\" is a comedic yet serious RPG. Whether you've played deck-building games before or not, everyone can enjoy this adventurous tale. Embark on a journey into the mysterious world to solve the city's disturbances!",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "releaseDate": "2026-12-31",
-      "rating": null,
-      "ratingCount": 0,
-      "hypes": 3,
-      "currentPlayers": null,
-      "steamReviewLabel": null,
-      "trendScore": 10.4,
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab87.jpg",
       "storeUrls": {}
     },
     {
@@ -81761,26 +81771,26 @@
   ],
   "streamerTrends": [
     {
-      "igdbId": "15536",
-      "twitchGameId": "491931",
-      "title": "Escape from Tarkov",
-      "titleJa": "逃离塔尔科夫",
-      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-285x380.jpg",
-      "totalViewers": 173098,
+      "igdbId": null,
+      "twitchGameId": "29595",
+      "title": "Dota 2",
+      "titleJa": "Dota 2",
+      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/29595-285x380.jpg",
+      "totalViewers": 337722,
       "activeStreams": 98,
-      "viewersPerStream": 1766.3,
+      "viewersPerStream": 3446.1,
       "streamerScore": 99.7
     },
     {
-      "igdbId": "125642",
-      "twitchGameId": "1702520304",
-      "title": "Path of Exile 2",
-      "titleJa": "Path of Exile 2",
-      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-285x380.jpg",
-      "totalViewers": 59320,
+      "igdbId": "123",
+      "twitchGameId": "18122",
+      "title": "World of Warcraft",
+      "titleJa": "World of Warcraft",
+      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-285x380.jpg",
+      "totalViewers": 63777,
       "activeStreams": 97,
-      "viewersPerStream": 611.5,
-      "streamerScore": 97.4
+      "viewersPerStream": 657.5,
+      "streamerScore": 97.6
     },
     {
       "igdbId": "115",
@@ -81788,9 +81798,20 @@
       "title": "League of Legends",
       "titleJa": "League of Legends",
       "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-285x380.jpg",
-      "totalViewers": 56201,
-      "activeStreams": 94,
-      "viewersPerStream": 597.9,
+      "totalViewers": 61130,
+      "activeStreams": 97,
+      "viewersPerStream": 630.2,
+      "streamerScore": 97.5
+    },
+    {
+      "igdbId": "1020",
+      "twitchGameId": "32982",
+      "title": "Grand Theft Auto V",
+      "titleJa": "Grand Theft Auto V",
+      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-285x380.jpg",
+      "totalViewers": 61066,
+      "activeStreams": 99,
+      "viewersPerStream": 616.8,
       "streamerScore": 97.4
     },
     {
@@ -81799,43 +81820,43 @@
       "title": "Counter-Strike",
       "titleJa": "Counter-Strike",
       "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32399-285x380.jpg",
-      "totalViewers": 52343,
-      "activeStreams": 96,
-      "viewersPerStream": 545.2,
-      "streamerScore": 97.1
-    },
-    {
-      "igdbId": "1020",
-      "twitchGameId": "32982",
-      "title": "Grand Theft Auto V",
-      "titleJa": "Grand Theft Auto V",
-      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-285x380.jpg",
-      "totalViewers": 53896,
-      "activeStreams": 99,
-      "viewersPerStream": 544.4,
-      "streamerScore": 97.1
-    },
-    {
-      "igdbId": "416015",
-      "twitchGameId": "1753787976",
-      "title": "ROB RUN",
-      "titleJa": "Rob Run",
-      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-285x380.jpg",
-      "totalViewers": 48214,
-      "activeStreams": 98,
-      "viewersPerStream": 492,
-      "streamerScore": 96.8
-    },
-    {
-      "igdbId": null,
-      "twitchGameId": "29595",
-      "title": "Dota 2",
-      "titleJa": "Dota 2",
-      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/29595-285x380.jpg",
-      "totalViewers": 42071,
+      "totalViewers": 59254,
       "activeStreams": 97,
-      "viewersPerStream": 433.7,
-      "streamerScore": 95.5
+      "viewersPerStream": 610.9,
+      "streamerScore": 97.4
+    },
+    {
+      "igdbId": "125642",
+      "twitchGameId": "1702520304",
+      "title": "Path of Exile 2",
+      "titleJa": "Path of Exile 2",
+      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-285x380.jpg",
+      "totalViewers": 57775,
+      "activeStreams": 96,
+      "viewersPerStream": 601.8,
+      "streamerScore": 97.4
+    },
+    {
+      "igdbId": "52189",
+      "twitchGameId": "1867279146",
+      "title": "Grand Theft Auto VI",
+      "titleJa": "Grand Theft Auto VI",
+      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-285x380.jpg",
+      "totalViewers": 46379,
+      "activeStreams": 96,
+      "viewersPerStream": 483.1,
+      "streamerScore": 96.6
+    },
+    {
+      "igdbId": "15707",
+      "twitchGameId": "491168",
+      "title": "Clash Royale",
+      "titleJa": "Clash Royale",
+      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491168_IGDB-285x380.jpg",
+      "totalViewers": 36591,
+      "activeStreams": 74,
+      "viewersPerStream": 494.5,
+      "streamerScore": 96.3
     },
     {
       "igdbId": "135400",
@@ -81843,33 +81864,22 @@
       "title": "Minecraft",
       "titleJa": "Minecraft",
       "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-285x380.jpg",
-      "totalViewers": 40741,
-      "activeStreams": 96,
-      "viewersPerStream": 424.4,
-      "streamerScore": 95.3
+      "totalViewers": 34005,
+      "activeStreams": 94,
+      "viewersPerStream": 361.8,
+      "streamerScore": 93.8
     },
     {
-      "igdbId": null,
-      "twitchGameId": "743",
-      "title": "Chess",
-      "titleJa": "Chess",
-      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/743-285x380.jpg",
-      "totalViewers": 39904,
-      "activeStreams": 99,
-      "viewersPerStream": 403.1,
-      "streamerScore": 94.8
-    },
-    {
-      "igdbId": "11198",
-      "twitchGameId": "30921",
-      "title": "Rocket League",
-      "titleJa": "Rocket League",
-      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/30921-285x380.jpg",
-      "totalViewers": 33037,
-      "activeStreams": 97,
-      "viewersPerStream": 340.6,
-      "streamerScore": 93.2
+      "igdbId": "1905",
+      "twitchGameId": "33214",
+      "title": "Fortnite",
+      "titleJa": "堡垒之夜",
+      "boxArtUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-285x380.jpg",
+      "totalViewers": 29645,
+      "activeStreams": 98,
+      "viewersPerStream": 302.5,
+      "streamerScore": 92
     }
   ],
-  "updatedAt": "2026-12-28T21:28:19.795Z"
+  "updatedAt": "2026-12-29T21:29:15.196Z"
 }
